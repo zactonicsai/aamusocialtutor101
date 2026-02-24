@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AAMU Social Work Year One — Study & Exam Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{display:['"Playfair Display"','Georgia','serif'],body:['"Nunito Sans"','system-ui','sans-serif'],mono:['"JetBrains Mono"','monospace']},colors:{maroon:{50:'#fdf2f4',100:'#fce7eb',200:'#f9d0d9',300:'#f4a9ba',400:'#ed7694',500:'#e04a70',600:'#c9285a',700:'#a91d49',800:'#8d1b40',900:'#7a1a3b',DEFAULT:'#8d1b40'},gold:{50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#f59e0b',600:'#d97706',700:'#b45309',800:'#92400e',900:'#78350f',DEFAULT:'#d4a017'}}}}}
+</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Nunito Sans',system-ui,sans-serif;transition:background .35s,color .35s}
+
+:root{--bg-primary:#faf8f5;--bg-card:#fff;--bg-muted:#f3efe9;--bg-deep:#e8e2d9;--text-primary:#1a1a1a;--text-secondary:#555;--text-muted:#888;--border:#e0dbd3;--accent:#8d1b40;--accent-light:#fdf2f4;--gold:#d4a017;--success:#16a34a;--danger:#dc2626;--info:#2563eb;--shadow:0 2px 16px rgba(0,0,0,.06);--correct-bg:#dcfce7;--correct-border:#16a34a;--wrong-bg:#fee2e2;--wrong-border:#dc2626;--highlight:#fef3c7;--help-bg:#eff6ff;--help-border:#3b82f6;--modal-bg:rgba(0,0,0,.45)}
+.dark{--bg-primary:#0c0c0c;--bg-card:#161616;--bg-muted:#1e1e1e;--bg-deep:#252525;--text-primary:#e8e4df;--text-secondary:#aaa;--text-muted:#666;--border:#2a2a2a;--accent:#e87ea0;--accent-light:#2a1520;--gold:#fbbf24;--shadow:0 2px 16px rgba(0,0,0,.35);--correct-bg:#052e16;--correct-border:#22c55e;--wrong-bg:#300a0a;--wrong-border:#f87171;--highlight:#422006;--help-bg:#0a1628;--help-border:#60a5fa;--modal-bg:rgba(0,0,0,.7)}
+.cb-mode{--accent:#0072B2;--accent-light:#e8f4fd;--gold:#E69F00;--success:#009E73;--danger:#D55E00;--info:#56B4E9;--correct-bg:#e0f5ed;--correct-border:#009E73;--wrong-bg:#fde8dc;--wrong-border:#D55E00;--help-bg:#e8f4fd;--help-border:#0072B2}
+.dark.cb-mode{--accent:#56B4E9;--accent-light:#0a2540;--gold:#E69F00;--success:#009E73;--danger:#D55E00;--info:#56B4E9;--correct-bg:#002e1e;--correct-border:#009E73;--wrong-bg:#2e1500;--wrong-border:#D55E00;--help-bg:#0a2540;--help-border:#56B4E9}
+
+body{background:var(--bg-primary);color:var(--text-primary)}
+.card{background:var(--bg-card);border:1px solid var(--border);box-shadow:var(--shadow)}
+.card-muted{background:var(--bg-muted)}
+.card-deep{background:var(--bg-deep)}
+.text-sec{color:var(--text-secondary)}.text-mut{color:var(--text-muted)}
+.accent-text{color:var(--accent)}.gold-text{color:var(--gold)}
+.accent-bg{background:var(--accent)}.accent-bg-light{background:var(--accent-light)}
+.highlight-bg{background:var(--highlight)}
+
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border-radius:8px;font-weight:700;font-size:.88rem;transition:all .2s;cursor:pointer;border:none;font-family:inherit}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}.btn-outline:hover{background:var(--accent-light)}
+.btn-gold{background:var(--gold);color:#1a1a1a}.btn-gold:hover{filter:brightness(1.1)}
+.btn-info{background:var(--info);color:#fff}.btn-info:hover{filter:brightness(1.15)}
+.btn-sm{padding:6px 14px;font-size:.8rem}
+.btn-xs{padding:4px 10px;font-size:.72rem;border-radius:6px}
+.btn-icon{padding:8px;border-radius:50%;background:var(--bg-muted);border:1px solid var(--border);cursor:pointer;transition:all .2s}
+.btn-icon:hover{background:var(--accent-light)}
+.btn-help{background:var(--help-bg);border:2px solid var(--help-border);color:var(--info);font-weight:700;border-radius:8px;padding:7px 14px;font-size:.82rem;cursor:pointer;transition:all .2s;font-family:inherit}
+.btn-help:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn-details{background:var(--bg-muted);border:1px solid var(--border);color:var(--text-secondary);padding:7px 14px;border-radius:8px;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit}
+.btn-details:hover{background:var(--accent-light);color:var(--accent);border-color:var(--accent)}
+
+.progress-bar{height:8px;background:var(--bg-muted);border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;border-radius:99px;transition:width .5s ease}
+
+.quiz-option{padding:14px 18px;border:2px solid var(--border);border-radius:10px;cursor:pointer;transition:all .2s;font-size:.93rem}
+.quiz-option:hover{border-color:var(--accent);background:var(--accent-light)}
+.quiz-option.selected{border-color:var(--accent);background:var(--accent-light);font-weight:700}
+.quiz-option.correct{border-color:var(--correct-border);background:var(--correct-bg)}
+.quiz-option.wrong{border-color:var(--wrong-border);background:var(--wrong-bg)}
+.quiz-option.disabled{pointer-events:none;opacity:.7}
+
+.tab-btn{padding:10px 22px;font-weight:700;border-bottom:3px solid transparent;color:var(--text-muted);cursor:pointer;transition:all .2s;background:none;border-top:none;border-left:none;border-right:none;font-family:inherit;font-size:.88rem}
+.tab-btn.active{color:var(--accent);border-bottom-color:var(--accent)}
+.tab-btn:hover{color:var(--accent)}
+
+.nav-link{padding:10px 16px;border-radius:8px;cursor:pointer;transition:all .15s;font-weight:600;background:none;border:none;font-family:inherit;font-size:.88rem;color:var(--text-secondary)}
+.nav-link:hover,.nav-link.active{background:var(--accent-light);color:var(--accent)}
+
+.badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:99px;font-size:.73rem;font-weight:700}
+.badge-accent{background:var(--accent-light);color:var(--accent)}
+.badge-gold{background:var(--highlight);color:var(--gold)}
+.badge-success{background:var(--correct-bg);color:var(--success)}
+.badge-help{background:var(--help-bg);color:var(--info)}
+.badge-danger{background:var(--wrong-bg);color:var(--danger)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideIn{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.anim-fade{animation:fadeUp .4s ease forwards}
+.anim-slide{animation:slideIn .35s ease forwards}
+.anim-pop{animation:popIn .3s ease forwards}
+
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg-muted)}::-webkit-scrollbar-thumb{background:var(--border);border-radius:99px}
+
+.topic-expand{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.topic-expand.open{max-height:8000px}
+
+/* Modal */
+.modal-overlay{position:fixed;inset:0;background:var(--modal-bg);z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .25s}
+.modal-overlay.show{opacity:1;pointer-events:auto}
+.modal-box{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;max-width:640px;width:100%;max-height:85vh;overflow-y:auto;box-shadow:0 24px 64px rgba(0,0,0,.2)}
+
+/* Details panel */
+.details-panel{background:var(--bg-muted);border:1px solid var(--border);border-radius:12px;padding:20px;margin-top:12px}
+.ref-link{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:6px;background:var(--accent-light);color:var(--accent);font-size:.78rem;font-weight:600;text-decoration:none;transition:all .2s;border:1px solid transparent}
+.ref-link:hover{border-color:var(--accent);filter:brightness(1.05)}
+
+/* Help popup */
+.help-popup{background:var(--help-bg);border:2px solid var(--help-border);border-radius:12px;padding:16px;margin-top:12px}
+
+/* Certificate */
+.cert-container{background:#fff;color:#1a1a1a;border:4px double var(--accent);border-radius:0;padding:48px;text-align:center;position:relative;overflow:hidden}
+.cert-container::before{content:'';position:absolute;inset:8px;border:2px solid var(--gold);pointer-events:none}
+.cert-seal{width:100px;height:100px;border-radius:50%;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;background:linear-gradient(135deg,#fef3c7,#fde68a)}
+
+/* Print */
+@media print{
+  body{background:#fff!important;color:#000!important;font-size:11pt}
+  .no-print{display:none!important}
+  .card{box-shadow:none!important;border:1px solid #ccc!important;break-inside:avoid}
+  .print-break{page-break-before:always}
+  .progress-fill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cert-container{border:4px double #8d1b40!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cert-container::before{border-color:#d4a017!important}
+  .cert-seal{border-color:#d4a017!important;background:#fef3c7!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .accent-bg{background:#8d1b40!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+#confetti-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- HEADER -->
+<header class="no-print" style="background:var(--bg-card);border-bottom:1px solid var(--border)">
+<div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between flex-wrap gap-3">
+  <div class="flex items-center gap-3">
+    <div style="width:44px;height:44px;border-radius:10px" class="accent-bg flex items-center justify-center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+    </div>
+    <div>
+      <h1 class="font-display text-xl font-bold" style="letter-spacing:-.02em">AAMU Social Work</h1>
+      <p class="text-xs text-mut">Year One Study & Exam Prep Tool</p>
+    </div>
+  </div>
+  <div class="flex items-center gap-2 flex-wrap">
+    <button onclick="toggleTheme()" class="btn-icon" id="themeBtn" aria-label="Toggle theme" title="Dark / Light mode">
+      <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+    </button>
+    <button onclick="toggleCB()" class="btn-icon" id="cbBtn" aria-label="Color-blind mode" title="Color-blind safe mode">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+    </button>
+    <button onclick="printReport()" class="btn-icon" title="Print report">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+    </button>
+  </div>
+</div>
+</header>
+
+<!-- NAV -->
+<nav class="no-print" style="background:var(--bg-card);border-bottom:1px solid var(--border)">
+<div class="max-w-7xl mx-auto px-4 flex gap-1 overflow-x-auto py-2">
+  <button class="nav-link active" onclick="showSection('learn')" id="nav-learn">📚 Learn</button>
+  <button class="nav-link" onclick="showSection('exam')" id="nav-exam">📝 Full Exam</button>
+  <button class="nav-link" onclick="showSection('report')" id="nav-report">📊 Reports</button>
+  <button class="nav-link" onclick="showSection('cert')" id="nav-cert">🏅 Certificate</button>
+  <button class="nav-link" onclick="showSection('data')" id="nav-data">💾 Import/Export</button>
+  <button class="nav-link" onclick="showSection('outline')" id="nav-outline">📋 AI Outline</button>
+</div>
+</nav>
+
+<!-- MAIN -->
+<main class="max-w-7xl mx-auto px-4 py-6">
+
+  <!-- LEARN -->
+  <section id="sec-learn" class="anim-fade">
+    <div class="card rounded-2xl p-6 mb-6" style="background:linear-gradient(135deg,var(--accent),#3a0a1c);color:#fff;position:relative;overflow:hidden">
+      <div style="position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.05)"></div>
+      <div style="position:absolute;left:-30px;bottom:-50px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.03)"></div>
+      <div class="relative z-10">
+        <p class="text-sm opacity-80 mb-1 font-bold tracking-widest uppercase" style="letter-spacing:.15em">Alabama A&M University</p>
+        <h2 class="font-display text-3xl font-bold mb-2">Bachelor of Arts in Social Work</h2>
+        <p class="opacity-90 max-w-2xl" style="line-height:1.65">First-year foundational topics from AAMU's CSWE-accredited program. Each topic includes detailed study material, reference links, mini-quizzes with help hints, and a comprehensive exam. <strong>No PII / No HIPAA data.</strong></p>
+        <div class="flex gap-3 mt-4 flex-wrap">
+          <div class="px-4 py-2 rounded-lg" style="background:rgba(255,255,255,.15)"><span class="text-2xl font-bold" id="hero-topics">0</span><span class="text-sm opacity-80 ml-1">Topics</span></div>
+          <div class="px-4 py-2 rounded-lg" style="background:rgba(255,255,255,.15)"><span class="text-2xl font-bold" id="hero-questions">0</span><span class="text-sm opacity-80 ml-1">Questions</span></div>
+          <div class="px-4 py-2 rounded-lg" style="background:rgba(255,255,255,.15)"><span class="text-2xl font-bold" id="hero-progress">0%</span><span class="text-sm opacity-80 ml-1">Mastery</span></div>
+        </div>
+      </div>
+    </div>
+    <div id="topics-container" class="space-y-4"></div>
+  </section>
+
+  <!-- EXAM -->
+  <section id="sec-exam" class="hidden anim-fade">
+    <div class="card rounded-2xl p-6 mb-6">
+      <div class="flex items-center justify-between flex-wrap gap-3 mb-4">
+        <div><h2 class="font-display text-2xl font-bold">Month One Comprehensive Exam</h2><p class="text-sec text-sm mt-1">25 questions across all topics. Using "Help Me" reduces your score by 50% on that question.</p></div>
+        <div id="exam-controls"><button class="btn btn-primary" onclick="startExam()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg> Start Exam</button></div>
+      </div>
+      <div id="exam-area"></div>
+    </div>
+  </section>
+
+  <!-- REPORTS -->
+  <section id="sec-report" class="hidden anim-fade">
+    <div class="card rounded-2xl p-6 mb-6"><h2 class="font-display text-2xl font-bold mb-1">Performance Report</h2><p class="text-sec text-sm mb-6">Track progress, help usage, and mastery over time.</p><div id="report-area"></div></div>
+  </section>
+
+  <!-- CERTIFICATE -->
+  <section id="sec-cert" class="hidden anim-fade">
+    <div class="card rounded-2xl p-6 mb-6">
+      <h2 class="font-display text-2xl font-bold mb-1">Achievement Certificate</h2>
+      <p class="text-sec text-sm mb-4">Generate and print your certificate based on best exam performance.</p>
+      <div id="cert-name-area" class="mb-4">
+        <label class="text-sm font-semibold block mb-1">Your Name (for certificate):</label>
+        <input type="text" id="cert-name" class="w-full max-w-sm px-4 py-2 rounded-lg" style="background:var(--bg-muted);border:1px solid var(--border);color:var(--text-primary);font-family:inherit" placeholder="Enter your full name">
+      </div>
+      <div class="flex gap-2 flex-wrap no-print mb-6">
+        <button class="btn btn-primary" onclick="generateCert()">🏅 Generate Certificate</button>
+        <button class="btn btn-outline" onclick="printCert()">🖨️ Print Certificate</button>
+      </div>
+      <div id="cert-area"></div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="sec-data" class="hidden anim-fade">
+    <div class="card rounded-2xl p-6 mb-6">
+      <h2 class="font-display text-2xl font-bold mb-1">Data Management</h2>
+      <p class="text-sec text-sm mb-6">Import custom content or export progress. <strong>Zero PII stored.</strong></p>
+      <div class="grid gap-4" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+        <div class="card-muted rounded-xl p-5"><h3 class="font-bold text-lg mb-2">📤 Export</h3><p class="text-sec text-sm mb-4">Download progress, content, or everything as JSON.</p><div class="flex gap-2 flex-wrap"><button class="btn btn-outline btn-sm" onclick="exportData('progress')">Progress</button><button class="btn btn-outline btn-sm" onclick="exportData('content')">Content</button><button class="btn btn-outline btn-sm" onclick="exportData('all')">All Data</button></div></div>
+        <div class="card-muted rounded-xl p-5"><h3 class="font-bold text-lg mb-2">📥 Import</h3><p class="text-sec text-sm mb-4">Load custom topics, questions, or restore progress.</p><label class="btn btn-outline btn-sm cursor-pointer">Choose JSON File<input type="file" accept=".json" onchange="importData(event)" class="hidden"></label><p class="text-xs text-mut mt-2" id="import-status"></p></div>
+        <div class="card-muted rounded-xl p-5"><h3 class="font-bold text-lg mb-2">🔄 Reset</h3><p class="text-sec text-sm mb-4">Clear all progress. Content remains.</p><button class="btn btn-sm" style="background:var(--danger);color:#fff" onclick="resetProgress()">Reset All Progress</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTLINE -->
+  <section id="sec-outline" class="hidden anim-fade">
+    <div class="card rounded-2xl p-6"><h2 class="font-display text-2xl font-bold mb-1">AI Learning Outline</h2><p class="text-sec text-sm mb-6">Non-PII, Non-HIPAA ways AI helps students learn.</p><div id="outline-content" class="space-y-4"></div></div>
+  </section>
+
+</main>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box anim-pop" id="modal-box" onclick="event.stopPropagation()">
+    <div class="p-6" id="modal-content"></div>
+  </div>
+</div>
+
+<footer class="no-print" style="background:var(--bg-card);border-top:1px solid var(--border);margin-top:40px">
+<div class="max-w-7xl mx-auto px-4 py-4 text-center text-sm text-mut">
+  AAMU Social Work Study Tool — <strong>No PII or HIPAA data collected.</strong> All data stays in your browser.<br>
+  Based on <a href="https://www.aamu.edu/academics/undergraduate-studies/bachelor-arts-social-work.html" target="_blank" class="accent-text underline">AAMU B.A. in Social Work</a> curriculum.
+</div>
+</footer>
+
+<canvas id="confetti-canvas"></canvas>
+
+<script>
+// ══════════════════════════════════════════════════════════════
+// STATIC JSON DATA STORE — ALL COURSE CONTENT
+// ══════════════════════════════════════════════════════════════
+const COURSE_DATA = {
+"program":"Alabama A&M University — B.A. in Social Work",
+"accreditation":"Council on Social Work Education (CSWE)",
+"framework":"EPSE — Ecological Perspective, Problem-Solving Model, Empowerment Perspective",
+"topics":[
+{
+  "id":"intro-sw",
+  "title":"Introduction to Social Work",
+  "course":"SWK 200 — Introduction to Social Work",
+  "icon":"🏛️",
+  "description":"Overview of social work as a profession: history, values, ethics, knowledge base, and areas of practice.",
+  "moreDetails":{
+    "overview":"This foundational course provides a comprehensive introduction to social work as a profession. Students explore the historical evolution from the Charity Organization Societies and Settlement House Movement to modern evidence-based practice. The course covers the profession's mission, values, and ethics while examining the diverse fields of practice including child welfare, mental health, healthcare, school social work, and community organizing.",
+    "keyFigures":[
+      {"name":"Jane Addams","detail":"Co-founded Hull House (1889) in Chicago. Nobel Peace Prize winner (1931). Pioneer of the Settlement House Movement that provided community services to immigrants and the poor."},
+      {"name":"Mary Richmond","detail":"Published 'Social Diagnosis' (1917), establishing casework methodology. Developed systematic assessment and intervention techniques that became the foundation of clinical social work."},
+      {"name":"Dorothea Dix","detail":"Advocated for humane treatment of people with mental illness in the 1840s. Her efforts led to the establishment of numerous state mental hospitals across the U.S."},
+      {"name":"Frances Perkins","detail":"First female U.S. Cabinet member (Secretary of Labor, 1933-1945). Key architect of the New Deal and Social Security Act."},
+      {"name":"Whitney M. Young Jr.","detail":"Civil Rights leader and Executive Director of the National Urban League (1961-1971). Bridged the gap between civil rights activism and social work practice."}
+    ],
+    "detailedConcepts":[
+      {"title":"Micro Practice","detail":"Direct practice with individuals and families. Includes counseling, case management, crisis intervention, and therapy. Social workers at this level focus on personal change and immediate problem-solving."},
+      {"title":"Mezzo Practice","detail":"Work with small groups, families, and organizations. Includes group therapy, family counseling, organizational management, and program development within agencies."},
+      {"title":"Macro Practice","detail":"Large-scale interventions targeting communities, policies, and systems. Includes community organizing, policy advocacy, social planning, and administration of social service programs."},
+      {"title":"Generalist Practice","detail":"The foundation of BSW education. Generalist practitioners are trained to assess and intervene at all system levels (micro, mezzo, macro) using a planned change process."},
+      {"title":"The Strengths Perspective","detail":"A philosophical approach that focuses on clients' abilities, talents, and resources rather than deficits. Assumes every individual, group, and community has strengths that can be mobilized for positive change."},
+      {"title":"Person-in-Environment (PIE)","detail":"A holistic framework that considers individuals within the context of their social, physical, and cultural environments. Recognizes that behavior is influenced by multiple interacting systems."}
+    ],
+    "references":[
+      {"title":"NASW — About Social Work","url":"https://www.socialworkers.org/Practice"},
+      {"title":"CSWE — What is Social Work?","url":"https://www.cswe.org/Students/What-Is-Social-Work"},
+      {"title":"AAMU Social Work Program","url":"https://www.aamu.edu/academics/colleges/education-humanities-behavioral-sciences/departments/social-work/programs.html"},
+      {"title":"National Association of Social Workers Code of Ethics","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics"},
+      {"title":"Social Work History Timeline — NASW","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"},
+      {"title":"Social Work License Map — BSW Guide","url":"https://socialworklicensemap.com/social-work-resources/what-is-social-work/"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Social work is a profession concerned with helping individuals, families, groups, and communities to enhance their individual and collective well-being.","moreInfo":"The profession is grounded in a set of core values including service, social justice, dignity, human relationships, integrity, and competence. Social workers operate in diverse settings from hospitals to schools to government agencies.","ref":{"title":"NASW — What Social Workers Do","url":"https://www.socialworkers.org/Practice"}},
+    {"text":"The NASW Code of Ethics provides core values: Service, Social Justice, Dignity and Worth of the Person, Importance of Human Relationships, Integrity, and Competence.","moreInfo":"Adopted by the NASW Delegate Assembly, the Code of Ethics serves as a guide to the everyday professional conduct of social workers. It outlines ethical principles derived from social work's core values and establishes standards for professional behavior.","ref":{"title":"NASW Code of Ethics Full Text","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"text":"Social work practice occurs at micro (individuals), mezzo (groups/families), and macro (communities/policy) levels.","moreInfo":"These three levels form the basis of generalist practice. A BSW-prepared social worker should be able to assess needs and intervene at any of these levels, understanding how they interconnect and influence one another.","ref":{"title":"CSWE Educational Policy","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}},
+    {"text":"The ecological perspective examines the person-in-environment (PIE) and how social contexts shape behavior.","moreInfo":"Developed from Bronfenbrenner's ecological systems theory, the PIE perspective is foundational in social work. It recognizes that human behavior cannot be understood in isolation — individuals exist within families, communities, cultures, and political-economic systems that all exert influence.","ref":{"title":"Person-in-Environment — Oxford Reference","url":"https://www.oxfordbibliographies.com/view/document/obo-9780195389678/obo-9780195389678-0092.xml"}},
+    {"text":"Generalist practice is the foundation of BSW-level work — social workers are trained to intervene at all system levels.","moreInfo":"Generalist practitioners use a planned change process (engagement, assessment, planning, implementation, evaluation, termination) across all client systems. This distinguishes BSW from specialized MSW practice.","ref":{"title":"CSWE Competencies for BSW","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}},
+    {"text":"Historical roots trace from the Settlement House Movement (Jane Addams) and the Charity Organization Societies.","moreInfo":"The COS (1877) focused on scientific charity and individual assessment, while the Settlement Houses (1889+) emphasized environmental reform and community engagement. These two movements represent the dual focus of social work: individual change and social change.","ref":{"title":"History of Social Work — Encyclopedia of Social Work","url":"https://oxfordre.com/socialwork"}},
+    {"text":"The strengths perspective focuses on client assets, resources, and resilience rather than deficits.","moreInfo":"Developed by Dennis Saleebey at the University of Kansas, this perspective shifts focus from 'what's wrong' to 'what's strong.' Key principles include every person has strengths, motivation grows from focusing on strengths, and the upper limits of growth are unknown.","ref":{"title":"Strengths-Based Practice — Social Work Encyclopedia","url":"https://oxfordre.com/socialwork"}}
+  ],
+  "studyTips":["Memorize the six core values from the NASW Code of Ethics — make flashcards.","Understand micro/mezzo/macro with concrete examples for each.","Create a timeline of social work history from 1870s to present.","Know Jane Addams, Mary Richmond, Dorothea Dix, and Frances Perkins."],
+  "quiz":[
+    {"q":"Which is NOT one of the six core values in the NASW Code of Ethics?","options":["Service","Profitability","Integrity","Social Justice"],"answer":1,"explanation":"Profitability is not a core value. The six are: Service, Social Justice, Dignity and Worth of the Person, Importance of Human Relationships, Integrity, Competence.","hint":"Think about what drives a helping profession — it's about people, not money. The values spell out the profession's commitment to human welfare.","hintRef":{"title":"NASW Code of Ethics — Core Values","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"q":"The 'person-in-environment' (PIE) perspective is associated with which framework?","options":["Psychoanalytic Theory","Ecological Perspective","Behaviorism","Conflict Theory"],"answer":1,"explanation":"The ecological perspective examines person-environment relationships — the PIE concept.","hint":"PIE looks at how someone's surroundings (family, community, culture) affect them. Which theory studies the relationship between living things and their environments?","hintRef":{"title":"Ecological Perspective in Social Work","url":"https://oxfordre.com/socialwork"}},
+    {"q":"Jane Addams is most closely associated with which movement?","options":["Charity Organization Societies","The Settlement House Movement","The Civil Rights Movement","The Temperance Movement"],"answer":1,"explanation":"Jane Addams co-founded Hull House in Chicago in 1889, a cornerstone of the Settlement House Movement.","hint":"Jane Addams opened a famous house in Chicago in 1889 where she and others lived among immigrant communities to provide services. What was this type of community center called?","hintRef":{"title":"Jane Addams — Hull House Museum","url":"https://www.hullhousemuseum.org"}},
+    {"q":"BSW-level social workers are trained primarily in which type of practice?","options":["Clinical practice","Generalist practice","Specialized practice","Administrative practice"],"answer":1,"explanation":"BSW programs prepare students for generalist practice across micro, mezzo, and macro levels.","hint":"BSW programs don't specialize — they train you to work at ALL levels (individuals, groups, communities). What's the term for someone who can do a little of everything?","hintRef":{"title":"CSWE BSW Standards","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}},
+    {"q":"Which practice level involves working with communities and policy?","options":["Micro","Mezzo","Macro","Meta"],"answer":2,"explanation":"Macro practice addresses large-scale systems including communities, organizations, and social policy.","hint":"The Greek prefix for 'large' or 'big' also describes the largest scale of social work practice — working with entire communities and changing policies.","hintRef":{"title":"Macro Social Work Practice","url":"https://socialworklicensemap.com/social-work-resources/macro-social-work/"}}
+  ]
+},
+{
+  "id":"hbse",
+  "title":"Human Behavior & the Social Environment",
+  "course":"SWK 310 — Human Behavior in the Social Environment I",
+  "icon":"🧠",
+  "description":"Human development across the lifespan and the social systems that influence behavior.",
+  "moreDetails":{
+    "overview":"HBSE is a core component of social work education that examines how biological, psychological, social, cultural, and spiritual dimensions interact to shape human development and behavior. Students learn multiple theoretical frameworks to understand individuals within their environmental contexts across the entire lifespan, from prenatal development through death and dying.",
+    "keyFigures":[
+      {"name":"Erik Erikson","detail":"Developed the 8-stage model of psychosocial development (1950). Each stage features a crisis that must be resolved: Trust vs. Mistrust (infancy) through Integrity vs. Despair (late adulthood)."},
+      {"name":"Urie Bronfenbrenner","detail":"Created the ecological systems theory (1979) with nested systems: microsystem, mesosystem, exosystem, macrosystem, chronosystem. Revolutionized how we understand environmental influence on development."},
+      {"name":"Abraham Maslow","detail":"Developed the hierarchy of needs (1943): physiological → safety → love/belonging → esteem → self-actualization. A humanistic approach to understanding motivation."},
+      {"name":"John Bowlby","detail":"Pioneered attachment theory (1958), demonstrating that early caregiver bonds are essential for healthy emotional development. Identified secure and insecure attachment patterns."},
+      {"name":"Jean Piaget","detail":"Developed the theory of cognitive development (1936) with four stages: sensorimotor, preoperational, concrete operational, formal operational."}
+    ],
+    "detailedConcepts":[
+      {"title":"Erikson's 8 Stages","detail":"Trust vs. Mistrust (0-1), Autonomy vs. Shame (1-3), Initiative vs. Guilt (3-6), Industry vs. Inferiority (6-12), Identity vs. Role Confusion (12-18), Intimacy vs. Isolation (18-40), Generativity vs. Stagnation (40-65), Integrity vs. Despair (65+)."},
+      {"title":"Bronfenbrenner's Ecological Model","detail":"Microsystem (direct environment), Mesosystem (connections between microsystems), Exosystem (indirect environment), Macrosystem (cultural values/laws), Chronosystem (changes over time)."},
+      {"title":"Attachment Styles","detail":"Secure attachment, anxious-ambivalent, avoidant, and disorganized. These early patterns influence relationships throughout life."},
+      {"title":"Social Determinants of Health","detail":"Conditions in places where people live, learn, work, and play that affect health outcomes: education, income, housing, food access, discrimination."}
+    ],
+    "references":[
+      {"title":"Erikson's Stages — Simply Psychology","url":"https://www.simplypsychology.org/Erik-Erikson.html"},
+      {"title":"Bronfenbrenner's Ecological Model","url":"https://www.simplypsychology.org/Bronfenbrenner.html"},
+      {"title":"Maslow's Hierarchy of Needs","url":"https://www.simplypsychology.org/maslow.html"},
+      {"title":"Bowlby's Attachment Theory","url":"https://www.simplypsychology.org/bowlby.html"},
+      {"title":"CSWE HBSE Competency Standards","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"},
+      {"title":"CDC — Social Determinants of Health","url":"https://www.cdc.gov/about/priorities/why-is-addressing-sdoh-important.html"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"HBSE examines biological, psychological, social, cultural, and spiritual dimensions of human development.","moreInfo":"This multidimensional approach ensures social workers consider the whole person. Biological factors include genetics and health; psychological includes cognition and emotion; social covers relationships and roles; cultural encompasses beliefs and traditions; spiritual addresses meaning and purpose.","ref":{"title":"HBSE in Social Work Education","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}},
+    {"text":"Erikson's stages of psychosocial development describe key conflicts at each life stage.","moreInfo":"Erikson proposed 8 stages from birth to death. Each stage presents a psychosocial crisis. Successful resolution leads to a virtue (e.g., Hope from Trust vs. Mistrust). Unsuccessful resolution can lead to maladaptive outcomes.","ref":{"title":"Erikson's Psychosocial Stages","url":"https://www.simplypsychology.org/Erik-Erikson.html"}},
+    {"text":"Systems theory views individuals as part of interconnected systems: family, community, organizations, society.","moreInfo":"General systems theory, applied to social work, sees the client as embedded in multiple overlapping systems. Change in one part of the system affects all other parts. Key concepts: boundaries, homeostasis, feedback loops, equifinality.","ref":{"title":"Systems Theory and Social Work","url":"https://oxfordre.com/socialwork"}},
+    {"text":"Bronfenbrenner's ecological model describes nested environmental systems.","moreInfo":"The five systems: Microsystem (family, school), Mesosystem (connections between microsystems), Exosystem (parent's workplace), Macrosystem (cultural values, laws), Chronosystem (historical events, transitions over time).","ref":{"title":"Bronfenbrenner's Ecological Systems","url":"https://www.simplypsychology.org/Bronfenbrenner.html"}},
+    {"text":"Maslow's hierarchy of needs prioritizes physiological needs through self-actualization.","moreInfo":"The five levels: Physiological (food, water, shelter), Safety (security, stability), Love/Belonging (relationships), Esteem (respect, achievement), Self-Actualization (reaching full potential). Lower needs must be met before higher needs can be pursued.","ref":{"title":"Maslow's Hierarchy","url":"https://www.simplypsychology.org/maslow.html"}},
+    {"text":"Attachment theory (Bowlby) emphasizes the importance of early caregiver-child bonds.","moreInfo":"Bowlby demonstrated that infants need a consistent, responsive caregiver for healthy development. Mary Ainsworth later identified attachment styles through the Strange Situation experiment: secure, anxious-ambivalent, avoidant, and later disorganized.","ref":{"title":"Attachment Theory Overview","url":"https://www.simplypsychology.org/bowlby.html"}},
+    {"text":"Understanding diversity factors is essential to HBSE.","moreInfo":"Race, ethnicity, gender, sexual orientation, class, disability, age, religion, and national origin all influence development. An intersectional lens reveals how these factors combine to create unique experiences.","ref":{"title":"Diversity in Human Development","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}}
+  ],
+  "studyTips":["Create a chart of Erikson's 8 stages with ages, crisis, and virtue for each.","Draw Bronfenbrenner's nested circles with your own life examples.","Compare Maslow's hierarchy with real-world social work scenarios.","Know the 4 attachment styles and their implications for adult relationships."],
+  "quiz":[
+    {"q":"According to Erikson, the psychosocial crisis of adolescence is:","options":["Trust vs. Mistrust","Industry vs. Inferiority","Identity vs. Role Confusion","Intimacy vs. Isolation"],"answer":2,"explanation":"Identity vs. Role Confusion is the crisis of adolescence (ages 12-18).","hint":"Teenagers are known for asking 'Who am I?' and trying on different roles. Erikson's fifth stage captures this search for personal identity during the teen years.","hintRef":{"title":"Erikson's Stage 5","url":"https://www.simplypsychology.org/Erik-Erikson.html"}},
+    {"q":"Bronfenbrenner's model that includes cultural values and laws is the:","options":["Microsystem","Mesosystem","Exosystem","Macrosystem"],"answer":3,"explanation":"The macrosystem encompasses cultural values, customs, laws, and social norms.","hint":"'Macro' means large. This is the outermost layer of Bronfenbrenner's model — the big-picture cultural, political, and economic systems that surround everything else.","hintRef":{"title":"Bronfenbrenner's Model","url":"https://www.simplypsychology.org/Bronfenbrenner.html"}},
+    {"q":"Which theorist developed the hierarchy of needs?","options":["Freud","Piaget","Maslow","Erikson"],"answer":2,"explanation":"Abraham Maslow developed the hierarchy of needs.","hint":"Think of a pyramid with food and water at the bottom and 'self-actualization' at the top. This humanistic psychologist believed people are motivated to fulfill needs in order.","hintRef":{"title":"Maslow's Theory","url":"https://www.simplypsychology.org/maslow.html"}},
+    {"q":"Attachment theory was developed primarily by:","options":["B.F. Skinner","John Bowlby","Carl Rogers","Albert Bandura"],"answer":1,"explanation":"John Bowlby developed attachment theory emphasizing early caregiver bonds.","hint":"This British psychiatrist studied the effects of maternal deprivation on children and proposed that the earliest bonds between children and caregivers have a lasting impact throughout life.","hintRef":{"title":"Bowlby's Attachment Theory","url":"https://www.simplypsychology.org/bowlby.html"}},
+    {"q":"HBSE stands for:","options":["Human Biology and Social Ethics","Human Behavior and the Social Environment","Health-Based Social Evaluation","Historical Behavior in Society and Education"],"answer":1,"explanation":"HBSE stands for Human Behavior and the Social Environment.","hint":"This course title combines two key elements social workers study: how people act/think (behavior) and the contexts that influence them (environment).","hintRef":{"title":"CSWE HBSE Curriculum","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}}
+  ]
+},
+{
+  "id":"sw-values-ethics",
+  "title":"Social Work Values & Ethics",
+  "course":"SWK 200 / SWK 300 — Professional Ethics",
+  "icon":"⚖️",
+  "description":"Core professional values, the NASW Code of Ethics, ethical decision-making, and professional boundaries.",
+  "moreDetails":{
+    "overview":"Ethics is the backbone of social work practice. This topic covers the NASW Code of Ethics in depth, ethical decision-making models, managing boundaries and dual relationships, confidentiality and its exceptions, informed consent, self-determination, and the social worker's duty to broader society. Students learn to navigate complex ethical dilemmas using structured frameworks.",
+    "keyFigures":[
+      {"name":"Frederic Reamer","detail":"Leading scholar on social work ethics. Author of 'Social Work Values and Ethics' and numerous articles on ethical decision-making frameworks."},
+      {"name":"NASW","detail":"The National Association of Social Workers developed and maintains the Code of Ethics, first adopted in 1960 and revised multiple times, most recently in 2021."}
+    ],
+    "detailedConcepts":[
+      {"title":"Ethical Decision-Making Models","detail":"Step-by-step frameworks: (1) Identify the ethical issue, (2) Determine applicable ethical standards, (3) Identify all parties affected, (4) Consider possible courses of action, (5) Evaluate consequences, (6) Choose and implement, (7) Document and evaluate."},
+      {"title":"Confidentiality Exceptions","detail":"Mandatory reporting of child/elder abuse, duty to warn when client threatens harm to identifiable person (Tarasoff), client consent, court orders, and when client is a danger to self."},
+      {"title":"Informed Consent","detail":"Clients must understand the purpose, risks, benefits, alternatives, and their right to refuse or withdraw from services. Must be voluntary and ongoing."},
+      {"title":"Dual Relationships","detail":"Having more than one role with a client (e.g., therapist and friend). Generally avoided but sometimes unavoidable in small/rural communities. Requires careful boundary management."}
+    ],
+    "references":[
+      {"title":"NASW Code of Ethics — Full Text","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"},
+      {"title":"Ethical Decision Making in Social Work — NASW","url":"https://www.socialworkers.org/About/Ethics"},
+      {"title":"Tarasoff v. Regents — Duty to Warn","url":"https://www.casebriefs.com/blog/law/torts/torts-keyed-to-prosser/duty/tarasoff-v-regents-of-university-of-california/"},
+      {"title":"AAMU BSW Program Ethics","url":"https://www.aamu.edu/academics/colleges/education-humanities-behavioral-sciences/departments/social-work/programs.html"},
+      {"title":"Reamer, F. — Social Work Ethics Resources","url":"https://oxfordre.com/socialwork"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"The NASW Code of Ethics is the primary ethical guide for social workers in the United States.","moreInfo":"The Code includes four sections: a Preamble, Purpose, Ethical Principles (based on core values), and Ethical Standards (detailed practice guidelines covering responsibilities to clients, colleagues, practice settings, profession, and society).","ref":{"title":"NASW Code of Ethics","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"text":"Six core values: Service, Social Justice, Dignity and Worth of the Person, Importance of Human Relationships, Integrity, Competence.","moreInfo":"Each value has an associated ethical principle. For example, Service leads to the principle 'Social workers' primary goal is to help people in need and to address social problems.'","ref":{"title":"NASW Core Values","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"text":"Ethical principles include informed consent, confidentiality, competent practice, cultural awareness, and avoiding conflicts of interest.","moreInfo":"These standards are organized into 6 sections: responsibilities to clients, colleagues, practice settings, as professionals, to the profession, and to broader society.","ref":{"title":"NASW Ethical Standards","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"text":"Dual relationships must be carefully managed or avoided.","moreInfo":"A dual relationship exists when a social worker has a professional role AND another role with the same person. Examples: being a client's therapist and their landlord. In rural settings, some overlap is inevitable but requires careful ethical management.","ref":{"title":"Managing Dual Relationships","url":"https://www.socialworkers.org/About/Ethics"}},
+    {"text":"Ethical dilemmas arise when two or more ethical principles conflict.","moreInfo":"Example: A client's self-determination may conflict with the duty to protect when a client is at risk. Structured ethical decision-making models help social workers navigate these tensions systematically.","ref":{"title":"Ethical Dilemmas in Practice","url":"https://oxfordre.com/socialwork"}},
+    {"text":"Self-determination: clients have the right to make their own decisions.","moreInfo":"This principle respects client autonomy. Exceptions exist when clients' actions pose serious risk to themselves or others. Social workers inform and advise but do not impose decisions.","ref":{"title":"Self-Determination Principle","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"text":"Social workers have a duty to challenge social injustice and advocate for vulnerable populations.","moreInfo":"Section 6 of the NASW Code of Ethics addresses responsibilities to the broader society, including promoting the general welfare, facilitating public participation, and engaging in social and political action.","ref":{"title":"Social Justice in Social Work","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}}
+  ],
+  "studyTips":["Read and bookmark the NASW Code of Ethics online.","Practice applying ethical principles to case scenarios.","Know the difference between confidentiality and its legal exceptions (mandatory reporting, duty to warn).","Study Reamer's ethical decision-making model step by step."],
+  "quiz":[
+    {"q":"The principle that clients have the right to make their own choices is called:","options":["Beneficence","Self-determination","Paternalism","Non-maleficence"],"answer":1,"explanation":"Self-determination respects clients' autonomy.","hint":"This principle is about respecting someone's right to choose for themselves, even if the social worker disagrees. It's the opposite of paternalism.","hintRef":{"title":"NASW Code — Self-Determination","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"q":"Which situation would MOST likely require breaking confidentiality?","options":["Client lost their job","Client plans to harm someone","Client disagrees with landlord","Client is unhappy with services"],"answer":1,"explanation":"Social workers must break confidentiality when there is imminent danger (duty to warn).","hint":"There's a famous court case (Tarasoff) that established when therapists MUST warn. It's about protecting people from serious, imminent harm.","hintRef":{"title":"Tarasoff — Duty to Warn","url":"https://www.casebriefs.com/blog/law/torts/torts-keyed-to-prosser/duty/tarasoff-v-regents-of-university-of-california/"}},
+    {"q":"A 'dual relationship' in social work refers to:","options":["Working with two clients at once","Having more than one role with a client","Being licensed in two states","Working at two agencies"],"answer":1,"explanation":"A dual relationship means having a professional AND another type of relationship with a client.","hint":"Imagine you're a therapist and you discover your client is also your neighbor's best friend who you socialize with. You now have two different types of relationships with the same person.","hintRef":{"title":"NASW — Dual Relationships","url":"https://www.socialworkers.org/About/Ethics"}},
+    {"q":"How many core values are in the NASW Code of Ethics?","options":["4","5","6","8"],"answer":2,"explanation":"Six core values: Service, Social Justice, Dignity and Worth of the Person, Importance of Human Relationships, Integrity, Competence.","hint":"The values can be remembered as: S-S-D-I-I-C. Service, Social Justice, Dignity/Worth, Importance of Human Relationships, Integrity, Competence. Count them!","hintRef":{"title":"NASW Core Values","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+    {"q":"Which ethical principle means 'do no harm'?","options":["Beneficence","Non-maleficence","Justice","Fidelity"],"answer":1,"explanation":"Non-maleficence means 'do no harm' — fundamental to helping professions.","hint":"The Latin prefix 'non-' means 'not' and 'maleficence' means 'doing evil or harm.' Put them together to get the principle meaning 'first, do no harm.'","hintRef":{"title":"Ethical Principles in Helping Professions","url":"https://oxfordre.com/socialwork"}}
+  ]
+},
+{
+  "id":"diversity-justice",
+  "title":"Diversity, Equity & Social Justice",
+  "course":"SWK 250 — Diversity & Social Justice",
+  "icon":"🌍",
+  "description":"Understanding oppression, privilege, cultural humility, and the social worker's role in advancing justice.",
+  "moreDetails":{
+    "overview":"This course examines how systems of power, privilege, and oppression operate in society and impact the populations social workers serve. Students develop cultural humility, understand intersectionality, and learn to advocate for social, economic, and environmental justice. The course is particularly relevant to AAMU's mission of serving historically oppressed populations.",
+    "keyFigures":[
+      {"name":"Kimberlé Crenshaw","detail":"Legal scholar who coined 'intersectionality' (1989) to describe how race, gender, and other identities overlap to create unique forms of discrimination."},
+      {"name":"bell hooks","detail":"Author and social critic whose work examined the intersection of race, capitalism, and gender. Notable works include 'Feminist Theory: From Margin to Center.'"},
+      {"name":"Paulo Freire","detail":"Brazilian educator who developed critical consciousness (conscientização). His work 'Pedagogy of the Oppressed' (1970) influences social work's approach to empowerment."},
+      {"name":"Iris Marion Young","detail":"Political philosopher who identified 'Five Faces of Oppression': exploitation, marginalization, powerlessness, cultural imperialism, and violence."}
+    ],
+    "detailedConcepts":[
+      {"title":"Intersectionality","detail":"Framework for understanding how multiple social identities (race, gender, class, sexuality, disability) intersect to create unique experiences of privilege and oppression that cannot be understood by examining each identity separately."},
+      {"title":"Cultural Humility vs. Competence","detail":"Cultural competence suggests mastery of other cultures (problematic). Cultural humility is an ongoing process: self-awareness of biases, openness to learning, commitment to challenging power imbalances."},
+      {"title":"Five Faces of Oppression","detail":"Iris Marion Young's framework: Exploitation (using others' labor), Marginalization (excluding groups), Powerlessness (lack of authority), Cultural Imperialism (dominant group's norms as universal), Violence (systematic attacks)."},
+      {"title":"Structural Racism","detail":"Racism embedded in policies, laws, and institutions rather than individual attitudes. Examples: redlining, disparities in education funding, mass incarceration."}
+    ],
+    "references":[
+      {"title":"Intersectionality — Kimberlé Crenshaw TED Talk","url":"https://www.ted.com/talks/kimberle_crenshaw_the_urgency_of_intersectionality"},
+      {"title":"NASW Cultural Standards","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"},
+      {"title":"AAMU Mission — Serving Oppressed Populations","url":"https://www.aamu.edu/academics/undergraduate-studies/bachelor-arts-social-work.html"},
+      {"title":"Race Forward — Racial Equity Resources","url":"https://www.raceforward.org/about/what-is-racial-equity"},
+      {"title":"Anti-Oppressive Social Work Practice","url":"https://oxfordre.com/socialwork"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Social justice is a core value: social workers challenge discrimination and promote equity.","moreInfo":"Social justice means pursuing equal rights, opportunities, and treatment for all people. Social workers advocate at individual, community, and policy levels to address inequality.","ref":{"title":"NASW Social Justice Priority","url":"https://www.socialworkers.org/Practice"}},
+    {"text":"Intersectionality (Kimberlé Crenshaw) examines how overlapping identities create unique experiences.","moreInfo":"Coined in 1989, intersectionality reveals that a Black woman's experience of discrimination differs from a white woman's or a Black man's because race and gender compound each other.","ref":{"title":"Crenshaw's Intersectionality","url":"https://www.ted.com/talks/kimberle_crenshaw_the_urgency_of_intersectionality"}},
+    {"text":"Cultural humility is an ongoing process of self-reflection and learning.","moreInfo":"Unlike cultural competence (which implies mastery), cultural humility acknowledges that learning about other cultures is lifelong. It requires examining one's own biases and power dynamics.","ref":{"title":"Cultural Humility in Social Work","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"text":"Privilege refers to unearned advantages based on identity.","moreInfo":"Privilege operates often invisibly to those who have it. White privilege, male privilege, heterosexual privilege, able-bodied privilege, and class privilege all confer advantages without individual merit.","ref":{"title":"Understanding Privilege","url":"https://www.raceforward.org/about/what-is-racial-equity"}},
+    {"text":"Structural/institutional racism operates through policies, practices, and systems.","moreInfo":"Examples include redlining (housing discrimination), school funding tied to property taxes, disparities in criminal sentencing, and health care access gaps. These are embedded in institutions, not just individual attitudes.","ref":{"title":"Structural Racism Explained","url":"https://www.raceforward.org/about/what-is-racial-equity"}},
+    {"text":"Vulnerable populations include people in poverty, communities of color, LGBTQ+ individuals, immigrants, people with disabilities, and the elderly.","moreInfo":"Social workers have a special responsibility to advocate for and serve populations who face barriers to accessing resources and services due to systemic oppression.","ref":{"title":"NASW — Vulnerable Populations","url":"https://www.socialworkers.org/Practice"}},
+    {"text":"The AAMU mission emphasizes serving historically oppressed populations.","moreInfo":"As an HBCU, Alabama A&M University has a particular commitment to preparing social workers who understand and can serve communities that have been historically marginalized by racism and other forms of oppression.","ref":{"title":"AAMU Social Work Mission","url":"https://www.aamu.edu/academics/undergraduate-studies/bachelor-arts-social-work.html"}}
+  ],
+  "studyTips":["Learn the key forms of oppression: racism, sexism, classism, ableism, heterosexism, ageism.","Compare cultural competence vs. cultural humility with examples.","Watch Kimberlé Crenshaw's TED Talk on intersectionality.","Study Iris Marion Young's Five Faces of Oppression."],
+  "quiz":[
+    {"q":"Intersectionality was coined by:","options":["Jane Addams","Kimberlé Crenshaw","W.E.B. Du Bois","bell hooks"],"answer":1,"explanation":"Kimberlé Crenshaw coined 'intersectionality' in 1989.","hint":"This legal scholar developed the term while analyzing how employment discrimination law failed to protect Black women, because it treated race and gender as separate categories.","hintRef":{"title":"Crenshaw's Intersectionality","url":"https://www.ted.com/talks/kimberle_crenshaw_the_urgency_of_intersectionality"}},
+    {"q":"Cultural humility differs from cultural competence because it emphasizes:","options":["Mastering all cultures","Ongoing self-reflection and learning","Treating everyone the same","Avoiding cultural topics"],"answer":1,"explanation":"Cultural humility is ongoing self-reflection, not claiming mastery.","hint":"The key word is 'humility' — being humble means acknowledging you'll never know everything about another culture. It's a journey, not a destination.","hintRef":{"title":"Cultural Humility Framework","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"q":"Institutional racism refers to:","options":["Individual prejudice","Racist policies within systems","Racism only in government","Historical racism that no longer exists"],"answer":1,"explanation":"Institutional racism operates through policies embedded in organizations and systems.","hint":"Think about how policies in housing, education, banking, and criminal justice can produce unequal outcomes even without any single person being intentionally racist.","hintRef":{"title":"Structural Racism","url":"https://www.raceforward.org/about/what-is-racial-equity"}},
+    {"q":"Which is an example of 'privilege'?","options":["Working hard for a promotion","Not being followed in stores due to race","Earning a college degree","Volunteering in the community"],"answer":1,"explanation":"Not being racially profiled is an unearned advantage based on racial identity.","hint":"Privilege means advantages you didn't earn through effort — they come from being part of a dominant group. Think about experiences that differ based purely on someone's identity.","hintRef":{"title":"Understanding Privilege","url":"https://www.raceforward.org/about/what-is-racial-equity"}},
+    {"q":"AAMU's social work mission specifically emphasizes serving:","options":["Only urban populations","Historically oppressed populations","Only graduate students","International populations exclusively"],"answer":1,"explanation":"AAMU's mission highlights preparing students from historically oppressed populations.","hint":"As an HBCU (Historically Black College and University), AAMU has a special mission focus. Read the program mission statement on their website for the exact language.","hintRef":{"title":"AAMU BSW Mission","url":"https://www.aamu.edu/academics/undergraduate-studies/bachelor-arts-social-work.html"}}
+  ]
+},
+{
+  "id":"sw-policy",
+  "title":"Social Welfare Policy",
+  "course":"SWK 350 — Social Welfare Policy",
+  "icon":"📜",
+  "description":"History and structure of social welfare in the U.S., policy analysis, and advocacy.",
+  "moreDetails":{
+    "overview":"This course examines how social welfare policies are created, implemented, and evaluated. Students learn the historical development of the American welfare state, analyze current programs, and develop skills in policy advocacy. The course covers major legislation, the policy-making process, and the social worker's role in influencing policy at local, state, and federal levels.",
+    "keyFigures":[
+      {"name":"Franklin D. Roosevelt","detail":"Signed the Social Security Act of 1935, creating the foundation of the American social safety net."},
+      {"name":"Lyndon B. Johnson","detail":"Launched the 'Great Society' programs (1964-65) including Medicare, Medicaid, Head Start, and the War on Poverty."},
+      {"name":"Frances Perkins","detail":"First female cabinet member who played a key role in crafting Social Security and labor protections."}
+    ],
+    "detailedConcepts":[
+      {"title":"Social Security Act (1935)","detail":"Created Old-Age Insurance (Social Security), Unemployment Insurance, Aid to Dependent Children (later AFDC/TANF), and grants for public health and child welfare."},
+      {"title":"Major Welfare Programs","detail":"TANF (cash assistance), SNAP (food), Medicaid (health for low-income), Medicare (health for elderly/disabled), SSI (supplemental income), WIC (women, infants, children), Housing Choice Vouchers (Section 8)."},
+      {"title":"Policy Analysis Framework","detail":"Steps: (1) Define the social problem, (2) Identify causes, (3) Examine current policies, (4) Propose alternatives, (5) Evaluate feasibility, (6) Recommend action."},
+      {"title":"Residual vs. Institutional","detail":"Residual: safety net only when other systems fail (U.S. model). Institutional: universal programs as ongoing right (Scandinavian model)."}
+    ],
+    "references":[
+      {"title":"Social Security Administration — History","url":"https://www.ssa.gov/history/"},
+      {"title":"TANF — Office of Family Assistance","url":"https://www.acf.hhs.gov/ofa/programs/tanf"},
+      {"title":"SNAP — USDA Food and Nutrition Service","url":"https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program"},
+      {"title":"Medicaid.gov","url":"https://www.medicaid.gov/"},
+      {"title":"Medicare.gov","url":"https://www.medicare.gov/"},
+      {"title":"Policy Advocacy in Social Work","url":"https://www.socialworkers.org/Advocacy"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Social welfare policy refers to government and institutional programs designed to address social needs.","moreInfo":"These policies allocate resources, establish eligibility criteria, and define how services are delivered to meet needs such as income support, healthcare, housing, and nutrition.","ref":{"title":"Social Welfare Policy Overview","url":"https://oxfordre.com/socialwork"}},
+    {"text":"The Social Security Act of 1935 created a safety net during the Great Depression.","moreInfo":"This landmark legislation established Old-Age Insurance, Unemployment Insurance, and Aid to Dependent Children. It remains the foundation of the American social welfare system.","ref":{"title":"SSA History","url":"https://www.ssa.gov/history/"}},
+    {"text":"Residual vs. institutional: residual (only when family/market fail) vs. institutional (ongoing societal responsibility).","moreInfo":"The U.S. primarily uses a residual approach with means-tested programs, while many European countries use an institutional approach with universal programs like healthcare and childcare.","ref":{"title":"Residual vs. Institutional Models","url":"https://oxfordre.com/socialwork"}},
+    {"text":"Key programs: TANF, SNAP, Medicaid, Medicare, Social Security, Child Welfare Services.","moreInfo":"TANF provides temporary cash assistance; SNAP provides food benefits; Medicaid covers low-income health; Medicare covers elderly/disabled health; Social Security provides retirement/disability income.","ref":{"title":"Benefits.gov — Program Finder","url":"https://www.benefits.gov/"}},
+    {"text":"Policy practice involves analyzing, developing, and advocating for policies that affect clients.","moreInfo":"Social workers engage in policy practice at multiple levels: writing letters to legislators, testifying at hearings, organizing community advocacy campaigns, and running for office.","ref":{"title":"NASW Policy Advocacy","url":"https://www.socialworkers.org/Advocacy"}},
+    {"text":"The policy analysis framework: identify problem, examine causes, evaluate policies, propose alternatives.","moreInfo":"This structured approach ensures thorough evaluation. Social workers must consider equity, effectiveness, efficiency, and the impact on vulnerable populations.","ref":{"title":"Policy Analysis Framework","url":"https://oxfordre.com/socialwork"}},
+    {"text":"Social workers have an ethical obligation to engage in policy advocacy.","moreInfo":"Section 6.04 of the NASW Code of Ethics states social workers should engage in social and political action to ensure equal access to resources and opportunities.","ref":{"title":"NASW Code — Section 6","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}}
+  ],
+  "studyTips":["Know major U.S. social welfare programs and who they serve.","Understand residual vs. institutional approaches with examples.","Memorize key dates: Social Security Act (1935), Medicare/Medicaid (1965), TANF (1996).","Practice applying a policy analysis framework to a current issue."],
+  "quiz":[
+    {"q":"The Social Security Act was enacted in which year?","options":["1920","1935","1964","1996"],"answer":1,"explanation":"The Social Security Act was signed in 1935 by FDR.","hint":"This law was a response to the Great Depression of the 1930s. President Roosevelt signed it as part of the New Deal to provide a safety net for Americans.","hintRef":{"title":"Social Security History","url":"https://www.ssa.gov/history/"}},
+    {"q":"TANF stands for:","options":["Temporary Aid for National Families","Temporary Assistance for Needy Families","Total Allocation of National Funds","Transitional Aid for New Families"],"answer":1,"explanation":"TANF replaced AFDC in 1996 welfare reform.","hint":"Created by the Personal Responsibility and Work Opportunity Reconciliation Act of 1996, this program replaced AFDC and added work requirements. It provides temporary cash help to families.","hintRef":{"title":"TANF Program","url":"https://www.acf.hhs.gov/ofa/programs/tanf"}},
+    {"q":"The 'residual' approach to social welfare means:","options":["Universal services for everyone","Help only when normal structures fail","Government provides all services","Welfare is permanent for all"],"answer":1,"explanation":"Residual = safety net when family, church, or market cannot meet needs.","hint":"Think of a 'residual' as what's left over. This approach says government programs should be the LAST resort, stepping in only when family and the marketplace have already failed.","hintRef":{"title":"Welfare Models","url":"https://oxfordre.com/socialwork"}},
+    {"q":"Which program provides health insurance for low-income individuals?","options":["Medicare","Medicaid","TANF","SNAP"],"answer":1,"explanation":"Medicaid is a joint federal-state program for eligible low-income individuals.","hint":"The two health programs sound similar: one is for the elderly (Medi-CARE = caring for the aged) and the other for low-income people (Medi-CAID = government aid).","hintRef":{"title":"Medicaid Overview","url":"https://www.medicaid.gov/"}},
+    {"q":"Policy practice in social work involves:","options":["Only clinical therapy","Analyzing and advocating for policies","Avoiding political involvement","Only working with individuals"],"answer":1,"explanation":"Policy practice = active engagement in policy analysis, development, and advocacy.","hint":"Social workers don't just work one-on-one with clients. At the macro level, they work to change the SYSTEMS and POLICIES that affect their clients' lives.","hintRef":{"title":"NASW Advocacy","url":"https://www.socialworkers.org/Advocacy"}}
+  ]
+},
+{
+  "id":"psych-foundations",
+  "title":"Psychology Foundations",
+  "course":"PSY 201 — General Psychology",
+  "icon":"💭",
+  "description":"Core psychological concepts and theories informing social work practice.",
+  "moreDetails":{
+    "overview":"General Psychology provides the behavioral science foundation for social work practice. Students learn major psychological theories, research methods, and concepts related to cognition, learning, personality, psychopathology, and human development that are directly applicable to understanding and helping clients.",
+    "keyFigures":[
+      {"name":"Sigmund Freud","detail":"Founded psychoanalysis. Concepts include the unconscious mind, id/ego/superego, defense mechanisms, and psychosexual stages."},
+      {"name":"B.F. Skinner","detail":"Pioneer of operant conditioning — behavior shaped by reinforcement and punishment."},
+      {"name":"Ivan Pavlov","detail":"Discovered classical conditioning through experiments with dogs' salivation responses."},
+      {"name":"Carl Rogers","detail":"Developed person-centered therapy emphasizing empathy, unconditional positive regard, and genuineness."},
+      {"name":"Albert Bandura","detail":"Social learning theory — people learn through observation (modeling). Famous Bobo doll experiment."},
+      {"name":"George Engel","detail":"Proposed the biopsychosocial model (1977) integrating biological, psychological, and social factors."}
+    ],
+    "detailedConcepts":[
+      {"title":"Classical Conditioning","detail":"Learning by association. Pavlov's dogs: Bell (neutral stimulus) paired with food (unconditioned stimulus) → bell alone produces salivation (conditioned response)."},
+      {"title":"Operant Conditioning","detail":"Learning through consequences. Positive reinforcement (reward), negative reinforcement (remove unpleasant), positive punishment (add unpleasant), negative punishment (remove pleasant)."},
+      {"title":"Cognitive Behavioral Theory","detail":"Thoughts influence feelings and behaviors. Cognitive distortions (all-or-nothing thinking, catastrophizing) can be identified and changed through structured interventions."},
+      {"title":"Biopsychosocial Model","detail":"Proposed by George Engel (1977). Health and illness are products of biological (genetics, brain chemistry), psychological (thoughts, emotions, behaviors), and social (relationships, culture, socioeconomic status) factors."}
+    ],
+    "references":[
+      {"title":"Simply Psychology — Major Perspectives","url":"https://www.simplypsychology.org/perspectives.html"},
+      {"title":"APA — Understanding Psychology","url":"https://www.apa.org/education-career/guide"},
+      {"title":"Classical Conditioning — Pavlov","url":"https://www.simplypsychology.org/pavlov.html"},
+      {"title":"Operant Conditioning — Skinner","url":"https://www.simplypsychology.org/operant-conditioning.html"},
+      {"title":"Biopsychosocial Model","url":"https://www.simplypsychology.org/what-is-the-biopsychosocial-model.html"},
+      {"title":"Carl Rogers Person-Centered Therapy","url":"https://www.simplypsychology.org/carl-rogers.html"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Psychology is the scientific study of behavior and mental processes.","moreInfo":"Psychology uses scientific methods to understand why people think, feel, and behave the way they do. Social workers draw on psychological knowledge to assess and help clients.","ref":{"title":"APA — What Is Psychology","url":"https://www.apa.org/education-career/guide"}},
+    {"text":"Key perspectives: psychodynamic, behavioral, cognitive, humanistic, biopsychosocial.","moreInfo":"Each perspective offers a different lens: psychodynamic (unconscious forces), behavioral (learned behaviors), cognitive (thought patterns), humanistic (personal growth), biopsychosocial (integrated model).","ref":{"title":"Psychology Perspectives","url":"https://www.simplypsychology.org/perspectives.html"}},
+    {"text":"Classical conditioning (Pavlov) and operant conditioning (Skinner) explain learning.","moreInfo":"Classical = learning through association (stimulus-response). Operant = learning through consequences (reinforcement/punishment). Both are used in behavioral interventions.","ref":{"title":"Learning Theories","url":"https://www.simplypsychology.org/pavlov.html"}},
+    {"text":"Piaget's cognitive development: sensorimotor, preoperational, concrete operational, formal operational.","moreInfo":"Sensorimotor (0-2): object permanence. Preoperational (2-7): symbolic thinking but egocentric. Concrete operational (7-11): logical thinking about concrete events. Formal operational (12+): abstract and hypothetical reasoning.","ref":{"title":"Piaget's Stages","url":"https://www.simplypsychology.org/piaget.html"}},
+    {"text":"Common conditions in social work: depression, anxiety, PTSD, substance use disorders.","moreInfo":"Social workers must understand the symptoms, causes, and evidence-based treatments for these conditions. They often co-occur and are influenced by trauma, poverty, and systemic factors.","ref":{"title":"NIMH — Mental Health Information","url":"https://www.nimh.nih.gov/health"}},
+    {"text":"The biopsychosocial model integrates biological, psychological, and social factors.","moreInfo":"George Engel proposed this in 1977 as an alternative to the purely biomedical model. It's the dominant framework in social work for understanding health, mental health, and human behavior.","ref":{"title":"Biopsychosocial Model","url":"https://www.simplypsychology.org/what-is-the-biopsychosocial-model.html"}},
+    {"text":"Resilience theory examines how individuals overcome adversity and trauma.","moreInfo":"Resilience is not a fixed trait but a dynamic process. Protective factors include strong relationships, problem-solving skills, self-regulation, and community support. Aligns with the strengths perspective.","ref":{"title":"Resilience Theory","url":"https://www.apa.org/topics/resilience"}}
+  ],
+  "studyTips":["Compare the major psychological perspectives in a table.","Learn Piaget's stages alongside Erikson's for full developmental picture.","Understand classical vs. operant conditioning with real examples.","Know the biopsychosocial model and how it applies to social work assessments."],
+  "quiz":[
+    {"q":"Pavlov's experiments demonstrated which type of learning?","options":["Operant conditioning","Classical conditioning","Observational learning","Cognitive restructuring"],"answer":1,"explanation":"Pavlov demonstrated classical conditioning through dogs and salivation.","hint":"Pavlov's dogs learned to salivate at the sound of a bell because it was repeatedly paired with food. This type of learning is about associations between stimuli.","hintRef":{"title":"Pavlov's Classical Conditioning","url":"https://www.simplypsychology.org/pavlov.html"}},
+    {"q":"The biopsychosocial model integrates which three factors?","options":["Body, mind, spirit","Biological, psychological, social","Behavior, personality, society","Brain, psyche, culture"],"answer":1,"explanation":"George Engel's model integrates biological, psychological, and social factors.","hint":"The name of the model literally contains the three factors: bio (biological) + psycho (psychological) + social. It was proposed by George Engel in 1977.","hintRef":{"title":"Biopsychosocial Model","url":"https://www.simplypsychology.org/what-is-the-biopsychosocial-model.html"}},
+    {"q":"Piaget's 'concrete operational' stage typically covers ages:","options":["0-2","2-7","7-11","12+"],"answer":2,"explanation":"Concrete operational (ages 7-11) = logical thinking about concrete events.","hint":"Piaget's four stages go in order: sensorimotor (babies), preoperational (toddlers/preschool), concrete operational (elementary school), formal operational (teens). Elementary schoolers are in this middle stage.","hintRef":{"title":"Piaget's Stages","url":"https://www.simplypsychology.org/piaget.html"}},
+    {"q":"Which perspective emphasizes unconscious motivations and early childhood?","options":["Behavioral","Cognitive","Psychodynamic","Humanistic"],"answer":2,"explanation":"Psychodynamic = unconscious processes and early experiences (rooted in Freud).","hint":"Sigmund Freud founded this approach, which focuses on how hidden, unconscious forces and early childhood experiences shape personality and behavior. Think id, ego, superego.","hintRef":{"title":"Psychodynamic Approach","url":"https://www.simplypsychology.org/perspectives.html"}},
+    {"q":"Resilience theory focuses on:","options":["Why people fail","How people overcome adversity","Diagnosing mental illness","Eliminating all stress"],"answer":1,"explanation":"Resilience theory examines factors enabling positive adaptation despite adversity.","hint":"This aligns with the strengths perspective in social work. Rather than asking 'what's wrong?' it asks 'how have you managed to cope and survive despite challenges?'","hintRef":{"title":"APA — Resilience","url":"https://www.apa.org/topics/resilience"}}
+  ]
+},
+{
+  "id":"sociology-foundations",
+  "title":"Sociology Foundations",
+  "course":"SOC 201 — Introduction to Sociology",
+  "icon":"🏘️",
+  "description":"Social structures, institutions, inequality, and their impact on individuals and communities.",
+  "moreDetails":{
+    "overview":"Sociology provides social workers with tools to understand how society is structured and how social forces shape individual lives. This course covers major theoretical perspectives, social institutions, stratification, culture, socialization, deviance, and social change — all essential for macro-level social work practice.",
+    "keyFigures":[
+      {"name":"Émile Durkheim","detail":"Father of sociology. Developed functionalism. Studied social solidarity, anomie, and suicide as social phenomena."},
+      {"name":"Karl Marx","detail":"Developed conflict theory. Analyzed class struggle, capitalism, and the relationship between economic systems and social structures."},
+      {"name":"Max Weber","detail":"Contributed to understanding bureaucracy, social stratification (class, status, power), and the role of culture in society."},
+      {"name":"George Herbert Mead","detail":"Pioneer of symbolic interactionism. Developed concepts of 'I' and 'Me' and emphasized the social construction of self."},
+      {"name":"W.E.B. Du Bois","detail":"First African American to earn a PhD from Harvard. Pioneered the study of race and 'double consciousness' in American society."}
+    ],
+    "detailedConcepts":[
+      {"title":"Functionalism","detail":"Society is a complex system of interdependent parts, each serving a function. Social institutions (family, education, religion) maintain social equilibrium. Dysfunction occurs when parts fail."},
+      {"title":"Conflict Theory","detail":"Society is characterized by inequality and competition for resources. Power dynamics between dominant and subordinate groups drive social change. Class, race, and gender are key axes of conflict."},
+      {"title":"Symbolic Interactionism","detail":"Micro-level theory examining how people create meaning through social interaction and shared symbols (language, gestures). Social reality is constructed through daily interactions."},
+      {"title":"Social Stratification","detail":"Hierarchical ranking of groups based on wealth, power, and prestige. Systems include class, caste, and estate. Stratification creates and perpetuates inequality."}
+    ],
+    "references":[
+      {"title":"American Sociological Association — What Is Sociology?","url":"https://www.asanet.org/about/what-sociology"},
+      {"title":"Simply Sociology — Perspectives","url":"https://www.simplypsychology.org/sociology.html"},
+      {"title":"W.E.B. Du Bois — NAACP","url":"https://naacp.org/find-resources/history-explained/civil-rights-leaders/web-du-bois"},
+      {"title":"Social Stratification — Khan Academy","url":"https://www.khanacademy.org/test-prep/mcat/society-and-culture/social-structures/a/social-stratification"},
+      {"title":"Sociological Imagination — C. Wright Mills","url":"https://www.asanet.org/about/what-sociology"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Sociology studies social behavior, institutions, structures, and how society influences individuals.","moreInfo":"C. Wright Mills called this the 'sociological imagination' — the ability to see how personal troubles are connected to broader social issues and structures.","ref":{"title":"What Is Sociology?","url":"https://www.asanet.org/about/what-sociology"}},
+    {"text":"Functionalism (Durkheim) views society as an interconnected system where each part serves a function.","moreInfo":"Manifest functions are intended outcomes (education teaches skills). Latent functions are unintended (education provides childcare). Dysfunctions are negative consequences.","ref":{"title":"Functionalism","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"text":"Conflict theory (Marx) focuses on power, inequality, and competition for resources.","moreInfo":"Marx argued that society is divided into those who own the means of production (bourgeoisie) and those who sell their labor (proletariat). This framework extends to race, gender, and other inequalities.","ref":{"title":"Conflict Theory","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"text":"Symbolic interactionism examines how people create meaning through interaction.","moreInfo":"Developed by George Herbert Mead and expanded by Herbert Blumer. Focuses on micro-level processes: how people interpret symbols, negotiate meaning, and construct social reality in everyday life.","ref":{"title":"Symbolic Interactionism","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"text":"Social stratification creates hierarchies based on class, race, gender, and other factors.","moreInfo":"Stratification is a system of structured inequality. It affects life chances: access to education, healthcare, housing, employment, and political power. Social workers serve those at the bottom of these hierarchies.","ref":{"title":"Social Stratification","url":"https://www.khanacademy.org/test-prep/mcat/society-and-culture/social-structures/a/social-stratification"}},
+    {"text":"Socialization is the process by which people learn cultural norms, values, and roles.","moreInfo":"Primary socialization occurs in the family. Secondary socialization happens through school, peers, media, and other institutions. Agents of socialization shape identity, beliefs, and behavior throughout life.","ref":{"title":"Socialization Process","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"text":"Understanding social institutions (family, education, religion, economy, government) is crucial for social work.","moreInfo":"Social institutions are organized patterns of beliefs and behavior that meet fundamental social needs. Social workers intervene when these institutions fail to meet the needs of individuals and communities.","ref":{"title":"Social Institutions","url":"https://www.asanet.org/about/what-sociology"}}
+  ],
+  "studyTips":["Compare functionalism, conflict theory, and symbolic interactionism in a chart.","Connect stratification to the populations social workers serve.","Study W.E.B. Du Bois's concept of 'double consciousness.'","Understand how the sociological imagination connects personal troubles to public issues."],
+  "quiz":[
+    {"q":"Which perspective views society as interconnected functioning parts?","options":["Conflict theory","Symbolic interactionism","Functionalism","Feminist theory"],"answer":2,"explanation":"Functionalism views society as a complex system whose parts work together.","hint":"This perspective uses an organic analogy — society is like a body where each organ (institution) has a role. If one part fails, it affects the whole. Durkheim is the key figure.","hintRef":{"title":"Functionalism Overview","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"q":"Karl Marx is most associated with:","options":["Functionalism","Conflict theory","Symbolic interactionism","Social constructionism"],"answer":1,"explanation":"Marx developed conflict theory focusing on class struggle and inequality.","hint":"Marx wrote 'The Communist Manifesto' and 'Das Kapital.' His theory focuses on the struggle between the wealthy owners (bourgeoisie) and the working class (proletariat).","hintRef":{"title":"Conflict Theory — Marx","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"q":"The process of learning cultural norms and values is called:","options":["Stratification","Socialization","Structuration","Secularization"],"answer":1,"explanation":"Socialization is the lifelong process of learning norms, values, and behaviors.","hint":"From childhood, we learn how to behave in society through family, school, peers, and media. This process of becoming a social being has a specific name ending in '-ization.'","hintRef":{"title":"Socialization","url":"https://www.simplypsychology.org/sociology.html"}},
+    {"q":"Social stratification refers to:","options":["Equal distribution of resources","Hierarchical ranking of groups","Geographic separation","Individual personality differences"],"answer":1,"explanation":"Social stratification = a system ranking categories of people in a hierarchy.","hint":"Think of layers (strata) in rock — society is similarly layered with some groups on top and others on the bottom based on wealth, power, and prestige.","hintRef":{"title":"Social Stratification","url":"https://www.khanacademy.org/test-prep/mcat/society-and-culture/social-structures/a/social-stratification"}},
+    {"q":"Which perspective studies how people create meaning through daily interactions?","options":["Functionalism","Conflict theory","Symbolic interactionism","Structural functionalism"],"answer":2,"explanation":"Symbolic interactionism focuses on interpretation and meaning in interactions.","hint":"This micro-level theory was developed by George Herbert Mead. It focuses on symbols (language, gestures) and how people interpret them differently in face-to-face encounters.","hintRef":{"title":"Symbolic Interactionism","url":"https://www.simplypsychology.org/sociology.html"}}
+  ]
+},
+{
+  "id":"english-composition",
+  "title":"English Composition for Social Work",
+  "course":"ENG 101/102 — English Composition I & II",
+  "icon":"✍️",
+  "description":"Writing skills for professional social work: documentation, reports, case notes, and APA formatting.",
+  "moreDetails":{
+    "overview":"Strong writing skills are essential for social work practice. Social workers produce case notes, psychosocial assessments, treatment plans, progress notes, policy briefs, grant proposals, and advocacy letters. This foundational course develops these skills while emphasizing APA format, person-first language, and objective professional documentation.",
+    "keyFigures":[
+      {"name":"APA","detail":"The American Psychological Association publishes the APA Publication Manual (7th edition), the standard style guide for social science writing."},
+      {"name":"NASW","detail":"Provides guidelines for professional documentation standards in social work practice."}
+    ],
+    "detailedConcepts":[
+      {"title":"APA Format Essentials","detail":"Double-spaced, 12pt Times New Roman, 1-inch margins, running head, title page, in-text citations (Author, Year), reference list. 7th edition removed the running head requirement for student papers."},
+      {"title":"Types of Professional Documentation","detail":"Intake assessments, psychosocial assessments, treatment/service plans, progress notes (SOAP, DAP, BIRP formats), discharge summaries, court reports, policy briefs, grant proposals."},
+      {"title":"Person-First Language","detail":"Put the person before the condition: 'person with a disability' not 'disabled person,' 'person experiencing homelessness' not 'homeless person,' 'person with a substance use disorder' not 'addict.'"},
+      {"title":"SOAP Notes","detail":"Subjective (client's own words), Objective (observable facts), Assessment (professional analysis), Plan (next steps). Standard format for progress documentation."}
+    ],
+    "references":[
+      {"title":"APA Style — Official Guide","url":"https://apastyle.apa.org/"},
+      {"title":"Purdue OWL — APA Format","url":"https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html"},
+      {"title":"Person-First Language Guide — CDC","url":"https://www.cdc.gov/about/communication/Key-Principles.html"},
+      {"title":"NASW Documentation Standards","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"},
+      {"title":"SOAP Notes Guide","url":"https://www.ncbi.nlm.nih.gov/books/NBK482263/"}
+    ]
+  },
+  "keyConcepts":[
+    {"text":"Professional writing is essential: social workers produce case notes, assessments, reports, and policy briefs.","moreInfo":"Documentation is considered a core competency. Poor documentation can lead to service gaps, legal liability, and ethical violations. Good documentation ensures continuity of care and accountability.","ref":{"title":"NASW Documentation Standards","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"text":"APA format is the standard citation style in social work.","moreInfo":"APA 7th edition (2019) is the current standard. Key elements include in-text citations, a reference list, proper heading levels, and specific formatting for different source types.","ref":{"title":"APA Style Official","url":"https://apastyle.apa.org/"}},
+    {"text":"Clear, concise, objective language is critical for documentation.","moreInfo":"Avoid subjective opinions in case notes. Use behavioral descriptions: instead of 'client was angry,' write 'client raised voice, clenched fists, and stated he felt frustrated.'","ref":{"title":"Professional Writing in SW","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"text":"Persuasive writing supports advocacy letters, policy briefs, and grant proposals.","moreInfo":"Social workers write to influence decision-makers. Effective advocacy writing includes a clear thesis, supporting evidence, emotional appeal balanced with facts, and a specific call to action.","ref":{"title":"Writing for Advocacy","url":"https://www.socialworkers.org/Advocacy"}},
+    {"text":"Critical thinking and analysis skills are developed through argumentative essays.","moreInfo":"Academic writing teaches students to evaluate evidence, construct logical arguments, consider counterarguments, and support claims with peer-reviewed sources.","ref":{"title":"Purdue OWL — Argumentative Essays","url":"https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/index.html"}},
+    {"text":"Person-first language is the professional standard.","moreInfo":"Examples: 'person experiencing homelessness' (not 'homeless person'), 'person with schizophrenia' (not 'schizophrenic'), 'person who uses a wheelchair' (not 'wheelchair-bound').","ref":{"title":"Person-First Language — CDC","url":"https://www.cdc.gov/about/communication/Key-Principles.html"}},
+    {"text":"Proper documentation protects clients, workers, and agencies legally and ethically.","moreInfo":"Documentation serves as the legal record of services. If challenged in court, if it wasn't documented, it didn't happen. Good records protect all parties and ensure quality of care.","ref":{"title":"Legal Aspects of Documentation","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}}
+  ],
+  "studyTips":["Practice APA format — master in-text citations and reference pages.","Learn person-first language for all common conditions.","Write practice SOAP notes using mock scenarios.","Review Purdue OWL's APA resources regularly."],
+  "quiz":[
+    {"q":"Which citation format is standard in social work?","options":["MLA","Chicago","APA","Harvard"],"answer":2,"explanation":"APA is the standard in social work and social sciences.","hint":"Social work is a social science, and the social sciences use the style guide published by the American Psychological Association. Look for the matching abbreviation.","hintRef":{"title":"APA Style","url":"https://apastyle.apa.org/"}},
+    {"q":"Person-first language means:","options":["Always using the client's first name","Putting the person before the condition","Writing in first person","Addressing the person before their family"],"answer":1,"explanation":"Person-first language puts the individual before their condition.","hint":"The key idea is dignity: say 'person WITH a disability' rather than labeling them BY their disability. The person comes first in the sentence structure.","hintRef":{"title":"Person-First Language Guide","url":"https://www.cdc.gov/about/communication/Key-Principles.html"}},
+    {"q":"Case notes should be:","options":["Subjective and emotional","Objective, specific, and factual","Written in client's words only","As brief as possible with no detail"],"answer":1,"explanation":"Case notes should be objective, specific, factual, and professional.","hint":"Think like a reporter documenting facts: what happened, what was observed, what was said. Leave personal opinions and emotions out of the record.","hintRef":{"title":"Documentation Standards","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"q":"Why is proper documentation important?","options":["Only for billing","Legal and ethical protection for all parties","It's not important","Only to satisfy supervisors"],"answer":1,"explanation":"Documentation protects clients, workers, and agencies legally and ethically.","hint":"The saying in social work is: 'If it isn't documented, it didn't happen.' Records serve as legal evidence, ensure care continuity, and protect everyone involved.","hintRef":{"title":"Legal Documentation in SW","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+    {"q":"A policy brief is best described as:","options":["A novel about policy","A concise document summarizing a policy issue and recommending action","A client's medical record","A personal journal entry"],"answer":1,"explanation":"A policy brief presents a policy issue with evidence and recommends action.","hint":"Think 'brief' = short and focused. It's a concise document (usually 2-4 pages) that summarizes a problem, presents evidence, and proposes specific policy solutions to decision-makers.","hintRef":{"title":"Writing Policy Briefs","url":"https://www.socialworkers.org/Advocacy"}}
+  ]
+}
+],
+"fullExam":[
+  {"q":"Which is a core value of social work according to NASW?","options":["Profit maximization","Social Justice","Political neutrality","Individual achievement"],"answer":1,"topic":"intro-sw","hint":"Review the six core values that form the ethical foundation of the profession.","hintRef":{"title":"NASW Core Values","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+  {"q":"The ecological perspective in social work emphasizes:","options":["Only individual psychology","Person-environment interaction","Medication management","Economic theory"],"answer":1,"topic":"intro-sw","hint":"This perspective looks at how people and their surroundings influence each other.","hintRef":{"title":"Ecological Perspective","url":"https://oxfordre.com/socialwork"}},
+  {"q":"According to Erikson, the major task of young adulthood is:","options":["Trust vs. Mistrust","Identity vs. Role Confusion","Intimacy vs. Isolation","Generativity vs. Stagnation"],"answer":2,"topic":"hbse","hint":"Young adults (18-40) are focused on forming close, committed relationships.","hintRef":{"title":"Erikson's Stages","url":"https://www.simplypsychology.org/Erik-Erikson.html"}},
+  {"q":"Systems theory views the client as:","options":["An isolated individual","Part of interconnected systems","A medical patient only","An economic unit"],"answer":1,"topic":"hbse","hint":"Systems theory sees everything as connected — change in one part affects all others.","hintRef":{"title":"Systems Theory","url":"https://oxfordre.com/socialwork"}},
+  {"q":"Informed consent means:","options":["Client signs any document","Clients understand and agree voluntarily","Agency decides for client","Parents decide for adult clients"],"answer":1,"topic":"sw-values-ethics","hint":"The key words are 'understand' and 'voluntarily' — both must be present.","hintRef":{"title":"Informed Consent","url":"https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English"}},
+  {"q":"A social worker discovers their client is a relative. This is a:","options":["Good networking opportunity","Dual relationship","Normal practice","Community integration"],"answer":1,"topic":"sw-values-ethics","hint":"When you have two different types of relationships with the same person...","hintRef":{"title":"Dual Relationships","url":"https://www.socialworkers.org/About/Ethics"}},
+  {"q":"Intersectionality helps us understand:","options":["How multiple identities create unique oppression experiences","Only racial discrimination","Economic theory","Medical diagnoses"],"answer":0,"topic":"diversity-justice","hint":"Kimberlé Crenshaw's concept examines overlapping identities.","hintRef":{"title":"Intersectionality","url":"https://www.ted.com/talks/kimberle_crenshaw_the_urgency_of_intersectionality"}},
+  {"q":"The strengths perspective focuses on:","options":["Client pathology","Client assets and resilience","Worker expertise over client knowledge","Diagnostic labeling"],"answer":1,"topic":"intro-sw","hint":"The opposite of a deficit-based approach — focus on what's STRONG, not wrong.","hintRef":{"title":"Strengths Perspective","url":"https://oxfordre.com/socialwork"}},
+  {"q":"Medicare primarily serves:","options":["Low-income families","People 65+ and some disabled individuals","Only veterans","Children under 18"],"answer":1,"topic":"sw-policy","hint":"Medi-CARE = caring for the aged. It's the health program for older adults.","hintRef":{"title":"Medicare","url":"https://www.medicare.gov/"}},
+  {"q":"SNAP provides assistance for:","options":["Housing","Food/nutrition","Transportation","Education"],"answer":1,"topic":"sw-policy","hint":"SNAP = Supplemental Nutrition Assistance Program. The name tells you what it covers.","hintRef":{"title":"SNAP Program","url":"https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program"}},
+  {"q":"Operant conditioning involves learning through:","options":["Association between stimuli","Consequences (reinforcement/punishment)","Observation of others","Unconscious processes"],"answer":1,"topic":"psych-foundations","hint":"Skinner's approach: behaviors are shaped by what happens AFTER them.","hintRef":{"title":"Operant Conditioning","url":"https://www.simplypsychology.org/operant-conditioning.html"}},
+  {"q":"Functionalism in sociology was developed by:","options":["Karl Marx","Max Weber","Émile Durkheim","George Herbert Mead"],"answer":2,"topic":"sociology-foundations","hint":"This French sociologist viewed society as an organism with interconnected parts.","hintRef":{"title":"Durkheim's Functionalism","url":"https://www.simplypsychology.org/sociology.html"}},
+  {"q":"The AAMU Social Work program uses which framework?","options":["CBT Framework","EPSE Framework","Medical Model","Freudian Framework"],"answer":1,"topic":"intro-sw","hint":"AAMU's mission statement specifically names this framework combining ecological perspective, problem-solving, and empowerment.","hintRef":{"title":"AAMU BSW Program","url":"https://www.aamu.edu/academics/undergraduate-studies/bachelor-arts-social-work.html"}},
+  {"q":"Cultural humility requires:","options":["Knowing everything about every culture","Ongoing self-reflection and willingness to learn","Avoiding discussion of culture","Treating everyone exactly the same"],"answer":1,"topic":"diversity-justice","hint":"Humility means admitting what you don't know and committing to keep learning.","hintRef":{"title":"Cultural Humility","url":"https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines"}},
+  {"q":"Which level of Maslow's hierarchy must be met first?","options":["Esteem","Belonging","Safety","Physiological needs"],"answer":3,"topic":"hbse","hint":"The very bottom of the pyramid — the most basic survival needs like food, water, shelter.","hintRef":{"title":"Maslow's Hierarchy","url":"https://www.simplypsychology.org/maslow.html"}},
+  {"q":"APA format is used in social work for:","options":["Only graduate work","Academic writing and citations","Personal journaling","Medical prescriptions"],"answer":1,"topic":"english-composition","hint":"APA is the standard style guide for all academic writing in the social sciences.","hintRef":{"title":"APA Style","url":"https://apastyle.apa.org/"}},
+  {"q":"The 1996 welfare reform replaced AFDC with:","options":["Social Security","TANF","Medicare","SNAP"],"answer":1,"topic":"sw-policy","hint":"The Personal Responsibility and Work Opportunity Act created this program with work requirements and time limits.","hintRef":{"title":"TANF History","url":"https://www.acf.hhs.gov/ofa/programs/tanf"}},
+  {"q":"Bronfenbrenner's microsystem includes:","options":["Cultural values and laws","Direct environments like family and school","Workplaces of parents","Historical events"],"answer":1,"topic":"hbse","hint":"'Micro' means small — the closest, most direct environments a person interacts with daily.","hintRef":{"title":"Bronfenbrenner's Model","url":"https://www.simplypsychology.org/Bronfenbrenner.html"}},
+  {"q":"Mary Richmond is known for developing:","options":["Settlement House Movement","Social casework methodology","NASW Code of Ethics","Cognitive Behavioral Therapy"],"answer":1,"topic":"intro-sw","hint":"She published 'Social Diagnosis' in 1917, creating a systematic method for working with individual clients.","hintRef":{"title":"Mary Richmond","url":"https://oxfordre.com/socialwork"}},
+  {"q":"Social stratification creates inequality based on:","options":["Only personal effort","Class, race, gender, and social factors","Intelligence alone","Geography only"],"answer":1,"topic":"sociology-foundations","hint":"Stratification is structural — it's built into social systems, not just individual merit.","hintRef":{"title":"Social Stratification","url":"https://www.khanacademy.org/test-prep/mcat/society-and-culture/social-structures/a/social-stratification"}},
+  {"q":"The duty to warn requires breaking confidentiality when:","options":["Client is unhappy","Client presents imminent danger","Client misses appointments","Supervisor casually requests it"],"answer":1,"topic":"sw-values-ethics","hint":"The Tarasoff case established that clinicians must warn identifiable potential victims.","hintRef":{"title":"Tarasoff Duty to Warn","url":"https://www.casebriefs.com/blog/law/torts/torts-keyed-to-prosser/duty/tarasoff-v-regents-of-university-of-california/"}},
+  {"q":"Instead of 'homeless person,' person-first language says:","options":["Vagrant","Person experiencing homelessness","Bum","Transient individual"],"answer":1,"topic":"english-composition","hint":"Put the PERSON before the condition. 'Person experiencing ___' is the standard format.","hintRef":{"title":"Person-First Language","url":"https://www.cdc.gov/about/communication/Key-Principles.html"}},
+  {"q":"The biopsychosocial model was proposed by:","options":["Sigmund Freud","George Engel","Abraham Maslow","Erik Erikson"],"answer":1,"topic":"psych-foundations","hint":"This physician proposed in 1977 that health requires understanding bio + psycho + social factors together.","hintRef":{"title":"Biopsychosocial Model","url":"https://www.simplypsychology.org/what-is-the-biopsychosocial-model.html"}},
+  {"q":"Which is NOT a social institution?","options":["Family","Education","Personal hobbies","Government"],"answer":2,"topic":"sociology-foundations","hint":"Social institutions are organized patterns that serve fundamental SOCIETAL needs. Personal activities don't qualify.","hintRef":{"title":"Social Institutions","url":"https://www.asanet.org/about/what-sociology"}},
+  {"q":"Generalist social work practice means:","options":["Specializing in one area","Intervening across multiple system levels","Only doing therapy","Working only with children"],"answer":1,"topic":"intro-sw","hint":"The word 'generalist' means able to do many things — not specialized in just one area. BSW = generalist.","hintRef":{"title":"Generalist Practice","url":"https://www.cswe.org/Accreditation/Standards-and-Policies"}}
+],
+"aiOutline":[
+  {"title":"Adaptive Study Guides","description":"AI generates personalized outlines based on quiz performance, highlighting weak areas and reinforcing strengths.","safe":true},
+  {"title":"Practice Question Generation","description":"AI creates unlimited practice questions on any topic, varying difficulty and format.","safe":true},
+  {"title":"Concept Explanation & Simplification","description":"AI explains complex theories using plain language, analogies, and examples.","safe":true},
+  {"title":"Flashcard Generation","description":"AI auto-generates flashcard sets for spaced-repetition review of key terms.","safe":true},
+  {"title":"Essay & Writing Feedback","description":"AI reviews drafts for APA formatting, argument structure, and person-first language.","safe":true},
+  {"title":"Scenario-Based Learning","description":"AI presents ethical dilemmas and case scenarios for decision-making practice.","safe":true},
+  {"title":"Study Schedule Optimization","description":"AI creates personalized study schedules based on exam dates and topic difficulty.","safe":true},
+  {"title":"Concept Mapping","description":"AI helps create visual concept maps connecting theories, theorists, and applications.","safe":true},
+  {"title":"Vocabulary Builder","description":"AI identifies key terms and provides definitions, examples, and memory aids.","safe":true},
+  {"title":"Exam Strategy Coaching","description":"AI provides test-taking strategies: time management, elimination techniques, question approaches.","safe":true}
+]
+};
+
+// ══════════════════════════════════════════
+// STATE
+// ══════════════════════════════════════════
+let state={topicQuizResults:{},examResults:[],topicsViewed:[],currentQuiz:null,currentExam:null,darkMode:false,cbMode:false};
+function loadState(){try{const s=localStorage.getItem('aamu-sw-v2');if(s)state={...state,...JSON.parse(s)}}catch(e){}if(state.darkMode)document.documentElement.classList.add('dark');if(state.cbMode)document.documentElement.classList.add('cb-mode');updateThemeIcons()}
+function saveState(){try{localStorage.setItem('aamu-sw-v2',JSON.stringify(state))}catch(e){}}
+
+// ══════════════════════════════════════════
+// THEME
+// ══════════════════════════════════════════
+function toggleTheme(){state.darkMode=!state.darkMode;document.documentElement.classList.toggle('dark');updateThemeIcons();saveState()}
+function toggleCB(){state.cbMode=!state.cbMode;document.documentElement.classList.toggle('cb-mode');document.getElementById('cbBtn').style.outline=state.cbMode?'2px solid var(--accent)':'none';saveState()}
+function updateThemeIcons(){document.getElementById('sunIcon').style.display=state.darkMode?'none':'block';document.getElementById('moonIcon').style.display=state.darkMode?'block':'none'}
+
+// ══════════════════════════════════════════
+// NAV
+// ══════════════════════════════════════════
+function showSection(id){['learn','exam','report','cert','data','outline'].forEach(s=>{const el=document.getElementById('sec-'+s);if(el)el.classList.toggle('hidden',s!==id);const nav=document.getElementById('nav-'+s);if(nav)nav.classList.toggle('active',s===id)});if(id==='report')renderReport();if(id==='outline')renderOutline();window.scrollTo({top:0,behavior:'smooth'})}
+
+// ══════════════════════════════════════════
+// MODAL
+// ══════════════════════════════════════════
+function openModal(html){document.getElementById('modal-content').innerHTML=html;document.getElementById('modal-overlay').classList.add('show')}
+function closeModal(e){if(e&&e.target!==document.getElementById('modal-overlay'))return;document.getElementById('modal-overlay').classList.remove('show')}
+
+// ══════════════════════════════════════════
+// RENDER TOPICS
+// ══════════════════════════════════════════
+function renderTopics(){
+  const c=document.getElementById('topics-container');
+  const topics=COURSE_DATA.topics;
+  let totalQ=0;topics.forEach(t=>totalQ+=t.quiz.length);totalQ+=COURSE_DATA.fullExam.length;
+  document.getElementById('hero-topics').textContent=topics.length;
+  document.getElementById('hero-questions').textContent=totalQ;
+  updateMastery();
+  c.innerHTML=topics.map((t,i)=>{
+    const r=state.topicQuizResults[t.id];
+    const bestScore=r?Math.max(...r.attempts.map(a=>Math.round(a.score/a.total*100))):0;
+    const attempted=r&&r.attempts.length>0;
+    const statusBadge=!attempted?'<span class="badge badge-accent">Not started</span>':bestScore>=80?'<span class="badge badge-success">✓ Mastered</span>':'<span class="badge badge-gold">In progress</span>';
+    const helpUsed=r?r.attempts.reduce((sum,a)=>sum+(a.helpsUsed||0),0):0;
+    return `<div class="card rounded-xl overflow-hidden anim-fade" style="animation-delay:${i*50}ms">
+      <button class="w-full text-left p-5 flex items-start gap-4 cursor-pointer" onclick="toggleTopic('${t.id}')">
+        <div class="text-3xl flex-shrink-0 mt-1">${t.icon}</div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-2 flex-wrap mb-1"><h3 class="font-display text-lg font-bold">${t.title}</h3>${statusBadge}${helpUsed>0?`<span class="badge badge-help">💡 ${helpUsed} helps used</span>`:''}</div>
+          <p class="text-sec text-sm">${t.course}</p>
+          <p class="text-mut text-sm mt-1">${t.description}</p>
+        </div>
+        <svg class="flex-shrink-0 mt-2 transition-transform duration-300" id="arrow-${t.id}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="topic-expand" id="topic-${t.id}">
+        <div class="px-5 pb-5 border-t" style="border-color:var(--border)">
+          <div class="flex gap-0 mt-4 mb-4 border-b" style="border-color:var(--border)">
+            <button class="tab-btn active" onclick="switchTab('${t.id}','concepts',this)">Key Concepts</button>
+            <button class="tab-btn" onclick="switchTab('${t.id}','tips',this)">Study Tips</button>
+            <button class="tab-btn" onclick="switchTab('${t.id}','quiz',this)">Quiz (${t.quiz.length})</button>
+          </div>
+          <!-- Concepts -->
+          <div id="tab-${t.id}-concepts" class="space-y-3">
+            ${t.keyConcepts.map((c,j)=>`<div class="anim-slide" style="animation-delay:${j*30}ms">
+              <div class="flex gap-3 items-start">
+                <span class="accent-text font-bold mt-0.5 flex-shrink-0">${j+1}.</span>
+                <div class="flex-1"><p class="text-sm" style="line-height:1.65">${c.text}</p>
+                  <div class="flex gap-2 mt-2 flex-wrap">
+                    <button class="btn-details" onclick="showConceptDetail('${t.id}',${j})">📖 More Details</button>
+                    <a href="${c.ref.url}" target="_blank" class="ref-link">🔗 ${c.ref.title}</a>
+                  </div>
+                </div>
+              </div>
+              <div id="concept-detail-${t.id}-${j}" class="hidden"></div>
+            </div>`).join('')}
+            <div class="mt-4 pt-4" style="border-top:1px solid var(--border)">
+              <button class="btn btn-gold btn-sm" onclick="showTopicDetails('${t.id}')">📚 Full Topic Details & References</button>
+            </div>
+          </div>
+          <!-- Tips -->
+          <div id="tab-${t.id}-tips" class="space-y-2 hidden">
+            ${t.studyTips.map((tip,j)=>`<div class="flex gap-3 items-start card-muted rounded-lg p-3 anim-slide" style="animation-delay:${j*30}ms">
+              <span class="text-lg">💡</span><p class="text-sm" style="line-height:1.6">${tip}</p>
+            </div>`).join('')}
+          </div>
+          <!-- Quiz -->
+          <div id="tab-${t.id}-quiz" class="hidden">
+            <div id="quiz-area-${t.id}">
+              <div class="text-center py-6">
+                <p class="text-sec mb-2">Test your knowledge on <strong>${t.title}</strong></p>
+                <p class="text-xs text-mut mb-3">💡 "Help Me" reduces your score by 50% on that question</p>
+                ${attempted?`<p class="text-sm text-mut mb-3">Best: <strong class="accent-text">${bestScore}%</strong> (${r.attempts.length} attempt${r.attempts.length>1?'s':''})</p>`:''}
+                <button class="btn btn-primary" onclick="startTopicQuiz('${t.id}')">${attempted?'🔄 Retake Quiz':'▶ Start Quiz'}</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function toggleTopic(id){const el=document.getElementById('topic-'+id);const arrow=document.getElementById('arrow-'+id);el.classList.toggle('open');arrow.style.transform=el.classList.contains('open')?'rotate(180deg)':'';if(el.classList.contains('open')&&!state.topicsViewed.includes(id)){state.topicsViewed.push(id);saveState()}}
+function switchTab(tid,tab,btn){['concepts','tips','quiz'].forEach(t=>{const el=document.getElementById(`tab-${tid}-${t}`);if(el)el.classList.toggle('hidden',t!==tab)});btn.parentElement.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active')}
+
+// ── Concept Detail Expand ──
+function showConceptDetail(tid,idx){
+  const el=document.getElementById(`concept-detail-${tid}-${idx}`);
+  if(!el.classList.contains('hidden')){el.classList.add('hidden');return}
+  const topic=COURSE_DATA.topics.find(t=>t.id===tid);
+  const c=topic.keyConcepts[idx];
+  el.innerHTML=`<div class="details-panel anim-fade">
+    <p class="text-sm" style="line-height:1.7">${c.moreInfo}</p>
+    <div class="mt-3"><a href="${c.ref.url}" target="_blank" class="ref-link">🔗 ${c.ref.title} →</a></div>
+  </div>`;
+  el.classList.remove('hidden');
+}
+
+// ── Full Topic Details Modal ──
+function showTopicDetails(tid){
+  const t=COURSE_DATA.topics.find(x=>x.id===tid);
+  const d=t.moreDetails;
+  openModal(`
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="font-display text-xl font-bold">${t.icon} ${t.title}</h2>
+      <button onclick="document.getElementById('modal-overlay').classList.remove('show')" class="btn-icon">✕</button>
+    </div>
+    <p class="text-sec text-sm mb-4" style="line-height:1.7">${d.overview}</p>
+    <h3 class="font-bold mb-2">Key Figures</h3>
+    <div class="space-y-2 mb-4">${d.keyFigures.map(f=>`<div class="card-muted rounded-lg p-3"><p class="font-bold text-sm accent-text">${f.name}</p><p class="text-sm text-sec" style="line-height:1.6">${f.detail}</p></div>`).join('')}</div>
+    <h3 class="font-bold mb-2">Detailed Concepts</h3>
+    <div class="space-y-2 mb-4">${d.detailedConcepts.map(c=>`<div class="card-muted rounded-lg p-3"><p class="font-bold text-sm">${c.title}</p><p class="text-sm text-sec" style="line-height:1.6">${c.detail}</p></div>`).join('')}</div>
+    <h3 class="font-bold mb-2">📎 Reference Links</h3>
+    <div class="flex flex-wrap gap-2">${d.references.map(r=>`<a href="${r.url}" target="_blank" class="ref-link">🔗 ${r.title}</a>`).join('')}</div>
+  `);
+}
+
+// ══════════════════════════════════════════
+// TOPIC QUIZ — with Help Me button
+// ══════════════════════════════════════════
+function startTopicQuiz(tid){
+  const topic=COURSE_DATA.topics.find(t=>t.id===tid);
+  state.currentQuiz={topicId:tid,questions:shuffleArray([...topic.quiz]),current:0,score:0,answers:[],helpsUsed:0,helpUsedThisQ:false};
+  renderQuizQ(tid);
+}
+function renderQuizQ(tid){
+  const qz=state.currentQuiz;const area=document.getElementById('quiz-area-'+tid);
+  const q=qz.questions[qz.current];const num=qz.current+1;const total=qz.questions.length;
+  qz.helpUsedThisQ=false;
+  area.innerHTML=`
+    <div class="mb-4">
+      <div class="flex items-center justify-between mb-2">
+        <span class="badge badge-accent">Question ${num}/${total}</span>
+        <div class="flex items-center gap-3"><span class="text-sm text-mut">Score: ${qz.score.toFixed(1)}/${qz.current}</span>${qz.helpsUsed>0?`<span class="badge badge-help">💡 ${qz.helpsUsed} helps</span>`:''}</div>
+      </div>
+      <div class="progress-bar"><div class="progress-fill accent-bg" style="width:${(num/total)*100}%"></div></div>
+    </div>
+    <p class="font-bold mb-3" style="line-height:1.55;font-size:1.02rem">${q.q}</p>
+    <div class="mb-3"><button class="btn-help" onclick="showQuizHelp('${tid}')" id="help-btn-${tid}">💡 Help Me <span class="text-xs opacity-70">(−50% on this question)</span></button></div>
+    <div id="help-area-${tid}" class="hidden"></div>
+    <div class="space-y-2" id="quiz-opts-${tid}">
+      ${q.options.map((o,i)=>`<div class="quiz-option" onclick="selectQuizAns('${tid}',${i})" id="qo-${tid}-${i}"><span class="font-mono text-xs text-mut mr-2">${String.fromCharCode(65+i)}.</span> ${o}</div>`).join('')}
+    </div>
+    <div id="quiz-fb-${tid}" class="mt-4"></div>`;
+}
+
+function showQuizHelp(tid){
+  const qz=state.currentQuiz;const q=qz.questions[qz.current];
+  if(qz.helpUsedThisQ)return;
+  qz.helpUsedThisQ=true;qz.helpsUsed++;
+  document.getElementById('help-btn-'+tid).disabled=true;
+  document.getElementById('help-btn-'+tid).style.opacity='.5';
+  document.getElementById('help-area-'+tid).innerHTML=`<div class="help-popup anim-fade mb-3">
+    <div class="flex items-start gap-2"><span class="text-lg">💡</span><div>
+      <p class="font-bold text-sm" style="color:var(--info)">Hint</p>
+      <p class="text-sm mt-1" style="line-height:1.6">${q.hint}</p>
+      <a href="${q.hintRef.url}" target="_blank" class="ref-link mt-2 inline-flex">🔗 ${q.hintRef.title}</a>
+      <p class="text-xs text-mut mt-2">⚠️ Score penalty applied: this question worth 50% less</p>
+    </div></div>
+  </div>`;
+  document.getElementById('help-area-'+tid).classList.remove('hidden');
+}
+
+function selectQuizAns(tid,sel){
+  const qz=state.currentQuiz;const q=qz.questions[qz.current];const correct=q.answer;const isCorrect=sel===correct;
+  const points=isCorrect?(qz.helpUsedThisQ?0.5:1):0;
+  qz.score+=points;
+  qz.answers.push({question:q.q,selected:sel,correct,isCorrect,helpUsed:qz.helpUsedThisQ,points});
+  q.options.forEach((_,i)=>{const el=document.getElementById(`qo-${tid}-${i}`);el.classList.add('disabled');if(i===correct)el.classList.add('correct');if(i===sel&&!isCorrect)el.classList.add('wrong')});
+  document.getElementById('quiz-fb-'+tid).innerHTML=`
+    <div class="p-3 rounded-lg mb-3" style="background:${isCorrect?'var(--correct-bg)':'var(--wrong-bg)'};border:1px solid ${isCorrect?'var(--correct-border)':'var(--wrong-border)'}">
+      <p class="font-bold text-sm">${isCorrect?'✅ Correct!':'❌ Incorrect'}${qz.helpUsedThisQ?' <span class="badge badge-help ml-1">Help used — 50% credit</span>':''}</p>
+      <p class="text-sm mt-1" style="line-height:1.5">${q.explanation}</p>
+    </div>
+    <button class="btn btn-primary btn-sm" onclick="${qz.current<qz.questions.length-1?`nextQuizQ('${tid}')`:`finishQuiz('${tid}')`}">${qz.current<qz.questions.length-1?'Next →':'See Results'}</button>`;
+}
+function nextQuizQ(tid){state.currentQuiz.current++;renderQuizQ(tid)}
+
+function finishQuiz(tid){
+  const qz=state.currentQuiz;const pct=Math.round(qz.score/qz.questions.length*100);
+  if(!state.topicQuizResults[tid])state.topicQuizResults[tid]={attempts:[]};
+  state.topicQuizResults[tid].attempts.push({score:qz.score,total:qz.questions.length,date:new Date().toISOString(),helpsUsed:qz.helpsUsed});
+  saveState();
+  const area=document.getElementById('quiz-area-'+tid);
+  area.innerHTML=`<div class="text-center py-6 anim-fade">
+    <div class="text-5xl mb-3">${pct>=80?'🎉':pct>=60?'👍':'📖'}</div>
+    <h3 class="font-display text-2xl font-bold mb-2">Quiz Complete!</h3>
+    <p class="text-3xl font-bold accent-text">${pct}%</p>
+    <p class="text-sec mt-1">${qz.score.toFixed(1)} / ${qz.questions.length} correct</p>
+    ${qz.helpsUsed>0?`<p class="text-sm mt-1"><span class="badge badge-help">💡 ${qz.helpsUsed} help${qz.helpsUsed>1?'s':''} used — score adjusted</span></p>`:''}
+    <p class="text-sm text-mut mt-2">${pct>=80?'Excellent! Topic mastered.':pct>=60?'Good! Review concepts you missed.':'Keep studying and try again.'}</p>
+    <div class="flex gap-2 justify-center mt-4">
+      <button class="btn btn-outline btn-sm" onclick="startTopicQuiz('${tid}')">🔄 Retake</button>
+      <button class="btn btn-primary btn-sm" onclick="switchTab('${tid}','concepts',document.querySelector('#topic-${tid} .tab-btn'))">📚 Review</button>
+    </div>
+  </div>`;
+  if(pct>=80)launchConfetti();
+  state.currentQuiz=null;updateMastery();renderTopics();
+}
+
+// ══════════════════════════════════════════
+// FULL EXAM — with Help Me
+// ══════════════════════════════════════════
+function startExam(){
+  state.currentExam={questions:shuffleArray([...COURSE_DATA.fullExam]),current:0,score:0,answers:[],startTime:Date.now(),helpsUsed:0,helpUsedThisQ:false};
+  renderExamQ();
+}
+function renderExamQ(){
+  const ex=state.currentExam;const area=document.getElementById('exam-area');const ctrl=document.getElementById('exam-controls');
+  const q=ex.questions[ex.current];const num=ex.current+1;const total=ex.questions.length;
+  const topic=COURSE_DATA.topics.find(t=>t.id===q.topic);ex.helpUsedThisQ=false;
+  ctrl.innerHTML=`<div class="flex gap-2 items-center"><span class="badge badge-gold">${Math.floor((Date.now()-ex.startTime)/60000)}m</span>${ex.helpsUsed>0?`<span class="badge badge-help">💡 ${ex.helpsUsed}</span>`:''}</div>`;
+  area.innerHTML=`
+    <div class="mb-4">
+      <div class="flex items-center justify-between mb-2"><span class="badge badge-accent">Q ${num}/${total}</span><span class="text-sm text-mut">${topic?topic.icon+' '+topic.title:''}</span></div>
+      <div class="progress-bar"><div class="progress-fill" style="width:${(num/total)*100}%;background:var(--gold)"></div></div>
+    </div>
+    <p class="font-bold mb-3 text-lg" style="line-height:1.5">${q.q}</p>
+    <div class="mb-3"><button class="btn-help" onclick="showExamHelp()" id="exam-help-btn">💡 Help Me <span class="text-xs opacity-70">(−50% on this question)</span></button></div>
+    <div id="exam-help-area" class="hidden"></div>
+    <div class="space-y-2" id="exam-opts">${q.options.map((o,i)=>`<div class="quiz-option" onclick="selectExamAns(${i})" id="eo-${i}"><span class="font-mono text-xs text-mut mr-2">${String.fromCharCode(65+i)}.</span> ${o}</div>`).join('')}</div>
+    <div id="exam-fb" class="mt-4"></div>`;
+}
+
+function showExamHelp(){
+  const ex=state.currentExam;const q=ex.questions[ex.current];
+  if(ex.helpUsedThisQ)return;ex.helpUsedThisQ=true;ex.helpsUsed++;
+  document.getElementById('exam-help-btn').disabled=true;document.getElementById('exam-help-btn').style.opacity='.5';
+  document.getElementById('exam-help-area').innerHTML=`<div class="help-popup anim-fade mb-3"><div class="flex items-start gap-2"><span class="text-lg">💡</span><div>
+    <p class="font-bold text-sm" style="color:var(--info)">Hint</p><p class="text-sm mt-1" style="line-height:1.6">${q.hint}</p>
+    <a href="${q.hintRef.url}" target="_blank" class="ref-link mt-2 inline-flex">🔗 ${q.hintRef.title}</a>
+    <p class="text-xs text-mut mt-2">⚠️ −50% credit on this question</p>
+  </div></div></div>`;
+  document.getElementById('exam-help-area').classList.remove('hidden');
+}
+
+function selectExamAns(sel){
+  const ex=state.currentExam;const q=ex.questions[ex.current];const correct=q.answer;const isCorrect=sel===correct;
+  const points=isCorrect?(ex.helpUsedThisQ?0.5:1):0;ex.score+=points;
+  ex.answers.push({question:q.q,selected:sel,correct,isCorrect,topic:q.topic,helpUsed:ex.helpUsedThisQ,points});
+  q.options.forEach((_,i)=>{const el=document.getElementById(`eo-${i}`);el.classList.add('disabled');if(i===correct)el.classList.add('correct');if(i===sel&&!isCorrect)el.classList.add('wrong')});
+  document.getElementById('exam-fb').innerHTML=`
+    <div class="p-3 rounded-lg mb-3" style="background:${isCorrect?'var(--correct-bg)':'var(--wrong-bg)'};border:1px solid ${isCorrect?'var(--correct-border)':'var(--wrong-border)'}">
+      <p class="font-bold text-sm">${isCorrect?'✅ Correct!':'❌ Incorrect — '+q.options[correct]}${ex.helpUsedThisQ?' <span class="badge badge-help ml-1">Help used</span>':''}</p>
+    </div>
+    <button class="btn btn-primary btn-sm" onclick="${ex.current<ex.questions.length-1?'nextExamQ()':'finishExam()'}">
+      ${ex.current<ex.questions.length-1?'Next →':'Finish Exam'}</button>`;
+}
+function nextExamQ(){state.currentExam.current++;renderExamQ()}
+
+function finishExam(){
+  const ex=state.currentExam;const pct=Math.round(ex.score/ex.questions.length*100);
+  const elapsed=Math.round((Date.now()-ex.startTime)/1000);const min=Math.floor(elapsed/60);const sec=elapsed%60;
+  state.examResults.push({score:ex.score,total:ex.questions.length,date:new Date().toISOString(),elapsed,helpsUsed:ex.helpsUsed,answers:ex.answers});
+  saveState();
+  const byTopic={};ex.answers.forEach(a=>{if(!byTopic[a.topic])byTopic[a.topic]={correct:0,total:0,points:0,helps:0};byTopic[a.topic].total++;byTopic[a.topic].points+=a.points;if(a.isCorrect)byTopic[a.topic].correct++;if(a.helpUsed)byTopic[a.topic].helps++});
+  document.getElementById('exam-controls').innerHTML=`<button class="btn btn-primary" onclick="startExam()">🔄 Retake</button>`;
+  document.getElementById('exam-area').innerHTML=`
+    <div class="anim-fade text-center py-6">
+      <div class="text-6xl mb-3">${pct>=80?'🏆':pct>=60?'🎯':'📚'}</div>
+      <h3 class="font-display text-3xl font-bold mb-2">Exam Complete!</h3>
+      <p class="text-4xl font-bold accent-text">${pct}%</p>
+      <p class="text-sec mt-1">${ex.score.toFixed(1)}/${ex.questions.length} — ${min}m ${sec}s</p>
+      ${ex.helpsUsed>0?`<p class="mt-1"><span class="badge badge-help">💡 ${ex.helpsUsed} help${ex.helpsUsed>1?'s':''} used</span></p>`:''}
+    </div>
+    <h4 class="font-bold mt-6 mb-3">Score by Topic</h4>
+    <div class="space-y-2">${Object.entries(byTopic).map(([tid,d])=>{const topic=COURSE_DATA.topics.find(t=>t.id===tid);const tpct=Math.round(d.points/d.total*100);
+      return `<div class="card-muted rounded-lg p-3 flex items-center gap-3"><span class="text-xl">${topic?.icon||'📋'}</span><div class="flex-1"><p class="font-semibold text-sm">${topic?.title||tid}${d.helps>0?' <span class="badge badge-help badge-sm">💡 '+d.helps+'</span>':''}</p><div class="progress-bar mt-1"><div class="progress-fill" style="width:${tpct}%;background:${tpct>=80?'var(--success)':tpct>=60?'var(--gold)':'var(--danger)'}"></div></div></div><span class="font-bold text-sm">${tpct}%</span></div>`}).join('')}</div>
+    <h4 class="font-bold mt-6 mb-3">Answer Review</h4>
+    <div class="space-y-2">${ex.answers.map((a,i)=>`<div class="p-3 rounded-lg text-sm" style="background:${a.isCorrect?'var(--correct-bg)':'var(--wrong-bg)'};border:1px solid ${a.isCorrect?'var(--correct-border)':'var(--wrong-border)'}"><span class="font-bold">${i+1}.</span> ${a.question} ${a.isCorrect?'✅':'❌'}${a.helpUsed?' 💡':''}</div>`).join('')}</div>
+    <div class="text-center mt-6"><button class="btn btn-gold" onclick="showSection('cert')">🏅 Generate Certificate</button></div>`;
+  if(pct>=80)launchConfetti();state.currentExam=null;updateMastery();
+}
+
+// ══════════════════════════════════════════
+// CERTIFICATE
+// ══════════════════════════════════════════
+function generateCert(){
+  const name=document.getElementById('cert-name').value.trim()||'Student';
+  const best=state.examResults.length>0?state.examResults.reduce((b,e)=>Math.round(e.score/e.total*100)>Math.round(b.score/b.total*100)?e:b):null;
+  if(!best){document.getElementById('cert-area').innerHTML='<p class="text-sec">Please complete the full exam first to generate your certificate.</p>';return}
+  const pct=Math.round(best.score/best.total*100);
+  const grade=pct>=90?'Honors':pct>=80?'Distinction':pct>=70?'Satisfactory':'Participation';
+  const d=new Date(best.date);
+  document.getElementById('cert-area').innerHTML=`
+    <div class="cert-container" id="cert-print">
+      <div class="cert-seal"><span style="font-size:2.2rem">🏛️</span></div>
+      <p style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;color:#8d1b40;margin:0">Certificate of Achievement</p>
+      <p style="font-size:.85rem;color:#666;margin:8px 0 20px;letter-spacing:.15em;text-transform:uppercase">Alabama A&M University — Social Work Program</p>
+      <div style="width:80px;height:2px;background:#d4a017;margin:0 auto 20px"></div>
+      <p style="font-size:.95rem;color:#555;margin-bottom:4px">This certifies that</p>
+      <p style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:#1a1a1a;margin:8px 0">${name}</p>
+      <p style="font-size:.95rem;color:#555;margin:8px 0">has successfully completed the</p>
+      <p style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;color:#8d1b40;margin:8px 0">Month One Social Work Foundations Exam</p>
+      <div style="display:flex;justify-content:center;gap:40px;margin:20px 0">
+        <div><p style="font-size:2rem;font-weight:800;color:#8d1b40">${pct}%</p><p style="font-size:.75rem;color:#888;text-transform:uppercase">Score</p></div>
+        <div><p style="font-size:2rem;font-weight:800;color:#d4a017">${grade}</p><p style="font-size:.75rem;color:#888;text-transform:uppercase">Achievement</p></div>
+        <div><p style="font-size:2rem;font-weight:800;color:#555">${best.score.toFixed(1)}/${best.total}</p><p style="font-size:.75rem;color:#888;text-transform:uppercase">Correct</p></div>
+      </div>
+      ${best.helpsUsed>0?`<p style="font-size:.75rem;color:#999;margin-top:8px">💡 ${best.helpsUsed} help hint${best.helpsUsed>1?'s':''} used during exam</p>`:''}
+      <div style="width:80px;height:2px;background:#d4a017;margin:20px auto"></div>
+      <p style="font-size:.85rem;color:#888">${d.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}</p>
+      <p style="font-size:.72rem;color:#aaa;margin-top:16px">AAMU Social Work Study Tool — For educational purposes. No PII collected.</p>
+    </div>`;
+}
+
+function printCert(){
+  generateCert();
+  setTimeout(()=>{
+    const el=document.getElementById('cert-print');
+    if(!el)return;
+    const w=window.open('','','width=800,height=600');
+    w.document.write(`<html><head><title>Certificate</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet"><style>body{margin:0;padding:40px;font-family:sans-serif}@media print{body{padding:0}}</style></head><body>${el.outerHTML}<script>setTimeout(()=>{window.print();window.close()},500)<\/script></body></html>`);
+    w.document.close();
+  },200);
+}
+
+// ══════════════════════════════════════════
+// REPORTS
+// ══════════════════════════════════════════
+function renderReport(){
+  const area=document.getElementById('report-area');const topics=COURSE_DATA.topics;
+  let totalAttempts=0,totalCorrect=0,totalQuestions=0,totalHelps=0;
+  topics.forEach(t=>{const r=state.topicQuizResults[t.id];if(r)r.attempts.forEach(a=>{totalAttempts++;totalCorrect+=a.score;totalQuestions+=a.total;totalHelps+=(a.helpsUsed||0)})});
+  state.examResults.forEach(e=>{totalAttempts++;totalCorrect+=e.score;totalQuestions+=e.total;totalHelps+=(e.helpsUsed||0)});
+  const overallPct=totalQuestions>0?Math.round(totalCorrect/totalQuestions*100):0;
+  area.innerHTML=`
+    <div class="grid gap-4 mb-6" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))">
+      <div class="card-muted rounded-xl p-4 text-center"><p class="text-3xl font-bold accent-text">${overallPct}%</p><p class="text-xs text-mut mt-1">Overall</p></div>
+      <div class="card-muted rounded-xl p-4 text-center"><p class="text-3xl font-bold gold-text">${totalAttempts}</p><p class="text-xs text-mut mt-1">Attempts</p></div>
+      <div class="card-muted rounded-xl p-4 text-center"><p class="text-3xl font-bold">${totalCorrect.toFixed(1)}/${totalQuestions}</p><p class="text-xs text-mut mt-1">Correct</p></div>
+      <div class="card-muted rounded-xl p-4 text-center"><p class="text-3xl font-bold">${totalHelps}</p><p class="text-xs text-mut mt-1">💡 Helps Used</p></div>
+      <div class="card-muted rounded-xl p-4 text-center"><p class="text-3xl font-bold">${state.topicsViewed.length}/${topics.length}</p><p class="text-xs text-mut mt-1">Topics Viewed</p></div>
+    </div>
+    <h3 class="font-display text-xl font-bold mb-4">Topic Mastery</h3>
+    <div class="space-y-3 mb-6">${topics.map(t=>{const r=state.topicQuizResults[t.id];const best=r?Math.max(...r.attempts.map(a=>Math.round(a.score/a.total*100))):0;const attempts=r?r.attempts.length:0;const helps=r?r.attempts.reduce((s,a)=>s+(a.helpsUsed||0),0):0;
+      return `<div class="card-muted rounded-lg p-4"><div class="flex items-center gap-3 mb-2"><span class="text-xl">${t.icon}</span><div class="flex-1"><p class="font-bold text-sm">${t.title}</p><p class="text-xs text-mut">${attempts} attempt${attempts!==1?'s':''}${helps>0?' · 💡 '+helps+' helps':''}</p></div><span class="font-bold ${best>=80?'':'gold-text'}">${best}%</span></div><div class="progress-bar"><div class="progress-fill" style="width:${best}%;background:${best>=80?'var(--success)':best>=60?'var(--gold)':'var(--danger)'}"></div></div></div>`}).join('')}</div>
+    <h3 class="font-display text-xl font-bold mb-4">Exam History</h3>
+    ${state.examResults.length===0?'<p class="text-sec text-sm">No exams yet.</p>':`<div class="space-y-2">${state.examResults.map((e,i)=>{const pct=Math.round(e.score/e.total*100);const d=new Date(e.date);return `<div class="card-muted rounded-lg p-3 flex items-center gap-3"><span class="text-xl">${pct>=80?'🏆':pct>=60?'🎯':'📚'}</span><div class="flex-1"><p class="font-bold text-sm">Attempt ${i+1} — ${d.toLocaleDateString()} ${d.toLocaleTimeString()}</p><p class="text-xs text-mut">${e.score.toFixed(1)}/${e.total} · ${Math.floor(e.elapsed/60)}m ${e.elapsed%60}s${e.helpsUsed>0?' · 💡 '+e.helpsUsed+' helps':''}</p></div><span class="font-bold text-lg ${pct>=80?'':'gold-text'}">${pct}%</span></div>`}).join('')}</div>`}`;
+}
+
+// ══════════════════════════════════════════
+// AI OUTLINE
+// ══════════════════════════════════════════
+function renderOutline(){
+  document.getElementById('outline-content').innerHTML=`
+    <div class="card-muted rounded-xl p-5 mb-4"><h3 class="font-display text-lg font-bold mb-2">🛡️ Privacy-First AI Learning</h3><p class="text-sm text-sec" style="line-height:1.7">These AI methods require <strong>NO PII</strong> and <strong>NO HIPAA data</strong>. Only academic content is used.</p></div>
+    <div class="space-y-3">${COURSE_DATA.aiOutline.map((item,i)=>`<div class="card rounded-xl p-5 anim-fade" style="animation-delay:${i*50}ms"><div class="flex items-start gap-3"><div class="w-8 h-8 rounded-full accent-bg flex items-center justify-center flex-shrink-0 text-white font-bold text-sm">${i+1}</div><div><h4 class="font-bold">${item.title}</h4><p class="text-sm text-sec mt-1" style="line-height:1.6">${item.description}</p><span class="badge badge-success mt-2">✓ No PII / No HIPAA</span></div></div></div>`).join('')}</div>`;
+}
+
+// ══════════════════════════════════════════
+// IMPORT / EXPORT
+// ══════════════════════════════════════════
+function exportData(type){
+  let data={};const ts=new Date().toISOString().slice(0,10);
+  if(type==='progress'||type==='all')data.progress={topicQuizResults:state.topicQuizResults,examResults:state.examResults,topicsViewed:state.topicsViewed,exportDate:new Date().toISOString()};
+  if(type==='content'||type==='all')data.content=COURSE_DATA;
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`aamu-sw-${type}-${ts}.json`;a.click();URL.revokeObjectURL(url);
+}
+function importData(event){
+  const file=event.target.files[0];if(!file)return;const status=document.getElementById('import-status');
+  const reader=new FileReader();reader.onload=function(e){try{const data=JSON.parse(e.target.result);
+    if(data.progress){if(data.progress.topicQuizResults)state.topicQuizResults={...state.topicQuizResults,...data.progress.topicQuizResults};if(data.progress.examResults)state.examResults=[...state.examResults,...data.progress.examResults];if(data.progress.topicsViewed)state.topicsViewed=[...new Set([...state.topicsViewed,...data.progress.topicsViewed])];saveState()}
+    if(data.content&&data.content.topics){data.content.topics.forEach(t=>{if(!COURSE_DATA.topics.find(x=>x.id===t.id))COURSE_DATA.topics.push(t)});if(data.content.fullExam)COURSE_DATA.fullExam=[...COURSE_DATA.fullExam,...data.content.fullExam]}
+    renderTopics();status.textContent='✅ Imported!';status.style.color='var(--success)'}catch(err){status.textContent='❌ Invalid JSON.';status.style.color='var(--danger)'}};reader.readAsText(file);
+}
+function resetProgress(){if(!confirm('Reset ALL progress?'))return;state.topicQuizResults={};state.examResults=[];state.topicsViewed=[];saveState();renderTopics();alert('Done.')}
+
+// ══════════════════════════════════════════
+// UTILS
+// ══════════════════════════════════════════
+function shuffleArray(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function updateMastery(){const t=COURSE_DATA.topics;let m=0;t.forEach(x=>{const r=state.topicQuizResults[x.id];if(r&&r.attempts.some(a=>Math.round(a.score/a.total*100)>=80))m++});document.getElementById('hero-progress').textContent=Math.round(m/t.length*100)+'%'}
+function printReport(){showSection('report');setTimeout(()=>window.print(),300)}
+
+function launchConfetti(){
+  const cv=document.getElementById('confetti-canvas');const ctx=cv.getContext('2d');cv.width=window.innerWidth;cv.height=window.innerHeight;
+  const pieces=[];const colors=['#8d1b40','#d4a017','#16a34a','#2563eb','#e04a70','#fbbf24'];
+  for(let i=0;i<120;i++)pieces.push({x:Math.random()*cv.width,y:Math.random()*cv.height-cv.height,w:Math.random()*10+4,h:Math.random()*6+3,color:colors[Math.floor(Math.random()*colors.length)],vy:Math.random()*3+2,vx:(Math.random()-.5)*2,rot:Math.random()*360,rv:(Math.random()-.5)*8});
+  let f=0;function draw(){ctx.clearRect(0,0,cv.width,cv.height);pieces.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.rot+=p.rv;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot*Math.PI/180);ctx.fillStyle=p.color;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);ctx.restore()});f++;if(f<120)requestAnimationFrame(draw);else ctx.clearRect(0,0,cv.width,cv.height)}draw();
+}
+
+// ══════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════
+loadState();renderTopics();
+</script>
+</body>
+</html>
